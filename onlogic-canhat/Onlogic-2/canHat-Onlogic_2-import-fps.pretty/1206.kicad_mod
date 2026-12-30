@@ -1,0 +1,123 @@
+(footprint "1206"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -1.04925 -1.5175 0)
+		(layer "F.SilkS")
+		(uuid "ec407fbb-7ea3-40a0-868f-28d64d25df79")
+		(effects
+			(font
+				(size 0.92 0.92)
+				(thickness 0.08)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "6ce960ef-593e-49d1-b4bb-ecca3df77f8e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "88a93fc6-01a9-4f30-a21b-178887aa692c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2a9c2c0f-89c2-4273-944b-db53a6b49d03")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.025 -1.125)
+		(end 2.025 -1.125)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "82cfa328-bb03-41a8-8831-76caec8873a1")
+	)
+	(fp_line
+		(start -2.025 1.125)
+		(end -2.025 -1.125)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7a2c6082-9f3f-4e79-bc96-09a020bcda42")
+	)
+	(fp_line
+		(start 2.025 -1.125)
+		(end 2.025 1.125)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3b4c98ad-65f3-4d56-b6b5-4dcf234da307")
+	)
+	(fp_line
+		(start 2.025 1.125)
+		(end -2.025 1.125)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a036cd99-4880-4e85-b4aa-70615d044600")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0.2 0)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Adhes")
+		(uuid "ec90cc8e-861b-476a-ac71-f867c4c74f9e")
+	)
+	(pad "1" smd roundrect
+		(at -1.45 0)
+		(size 0.9 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "37297fed-edff-4256-97ca-05c6f1ea5b2f")
+	)
+	(pad "2" smd roundrect
+		(at 1.45 0)
+		(size 0.9 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "09560cfb-3fa1-489e-885b-8e28e360642d")
+	)
+	(embedded_fonts no)
+)
