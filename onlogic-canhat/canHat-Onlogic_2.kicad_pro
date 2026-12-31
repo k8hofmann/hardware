@@ -69,7 +69,13 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "filename": "board_design_settings.json",
@@ -154,7 +160,7 @@
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.15,
+        "min_track_width": 0.2,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
         "solder_mask_to_copper_clearance": 0.0,
@@ -207,7 +213,12 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.2,
+        0.3,
+        0.5
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -234,7 +245,16 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        },
+        {
+          "diameter": 0.6,
+          "drill": 0.3
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -264,64 +284,7 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [
-      [
-        "ground_pin_not_ground|5410200|1117600|b795b093-c298-48c4-8ab0-5928d744d3a6|00000000-0000-0000-0000-000000000000|/ec82db4e-9368-44bb-aeec-8955337cfba4|/ec82db4e-9368-44bb-aeec-8955337cfba4|",
-        ""
-      ],
-      [
-        "ground_pin_not_ground|5410200|381000|e03f180f-a339-4ada-aaf0-824bca31b928|00000000-0000-0000-0000-000000000000|/ec82db4e-9368-44bb-aeec-8955337cfba4|/ec82db4e-9368-44bb-aeec-8955337cfba4|",
-        ""
-      ],
-      [
-        "ground_pin_not_ground|5410200|533400|45400d5f-e70d-4e96-b6d9-33aed03e39d9|00000000-0000-0000-0000-000000000000|/ec82db4e-9368-44bb-aeec-8955337cfba4|/ec82db4e-9368-44bb-aeec-8955337cfba4|",
-        ""
-      ],
-      [
-        "ground_pin_not_ground|5410200|965200|900cc796-cbde-417c-98ed-210dbffd99f7|00000000-0000-0000-0000-000000000000|/ec82db4e-9368-44bb-aeec-8955337cfba4|/ec82db4e-9368-44bb-aeec-8955337cfba4|",
-        ""
-      ],
-      [
-        "pin_to_pin|3187700|3086100|42aefa61-3fcd-408a-bfe0-a3d8077a2870|2e53586c-5ba8-42df-95f2-98ef5079fe61|/ec82db4e-9368-44bb-aeec-8955337cfba4|/ec82db4e-9368-44bb-aeec-8955337cfba4|/ec82db4e-9368-44bb-aeec-8955337cfba4",
-        ""
-      ],
-      [
-        "pin_to_pin|3911600|546100|2200188e-2018-405b-9829-77b0856a12e9|d1ef6e4a-719b-4258-bd8b-740ce36fe40b|/ec82db4e-9368-44bb-aeec-8955337cfba4|/ec82db4e-9368-44bb-aeec-8955337cfba4|/ec82db4e-9368-44bb-aeec-8955337cfba4",
-        ""
-      ],
-      [
-        "pin_to_pin|3937000|863600|5a6c41a7-30b0-450e-b61a-4c3d504a7cf4|a47c1f27-87ce-4739-9e4b-553326bf73fa|/ec82db4e-9368-44bb-aeec-8955337cfba4|/ec82db4e-9368-44bb-aeec-8955337cfba4|/ec82db4e-9368-44bb-aeec-8955337cfba4",
-        ""
-      ],
-      [
-        "pin_to_pin|4114800|1206500|0d310eaa-0e50-4cd7-ae49-8323846fcd44|2e53586c-5ba8-42df-95f2-98ef5079fe61|/ec82db4e-9368-44bb-aeec-8955337cfba4|/ec82db4e-9368-44bb-aeec-8955337cfba4|/ec82db4e-9368-44bb-aeec-8955337cfba4",
-        ""
-      ],
-      [
-        "pin_to_pin|4127500|1092200|240a188a-c62c-40ea-b080-34fa5c202554|2e53586c-5ba8-42df-95f2-98ef5079fe61|/ec82db4e-9368-44bb-aeec-8955337cfba4|/ec82db4e-9368-44bb-aeec-8955337cfba4|/ec82db4e-9368-44bb-aeec-8955337cfba4",
-        ""
-      ],
-      [
-        "pin_to_pin|4127500|1498600|82732a31-42fc-4416-96c8-829d89a3fef6|2e53586c-5ba8-42df-95f2-98ef5079fe61|/ec82db4e-9368-44bb-aeec-8955337cfba4|/ec82db4e-9368-44bb-aeec-8955337cfba4|/ec82db4e-9368-44bb-aeec-8955337cfba4",
-        ""
-      ],
-      [
-        "pin_to_pin|4127500|1612900|ba700625-5417-4a7c-9ad3-4e67d702dace|2e53586c-5ba8-42df-95f2-98ef5079fe61|/ec82db4e-9368-44bb-aeec-8955337cfba4|/ec82db4e-9368-44bb-aeec-8955337cfba4|/ec82db4e-9368-44bb-aeec-8955337cfba4",
-        ""
-      ],
-      [
-        "pin_to_pin|4127500|546100|4f58b35d-ebc2-4141-8960-d647202ba135|ea70c1da-8808-48a1-a442-299cc1b316fc|/ec82db4e-9368-44bb-aeec-8955337cfba4|/ec82db4e-9368-44bb-aeec-8955337cfba4|/ec82db4e-9368-44bb-aeec-8955337cfba4",
-        ""
-      ],
-      [
-        "pin_to_pin|4140200|863600|3e3717c2-a4a6-472f-acce-4ea1eeb6630a|d0e0b597-010d-4b7f-883b-a38ba2a02ba7|/ec82db4e-9368-44bb-aeec-8955337cfba4|/ec82db4e-9368-44bb-aeec-8955337cfba4|/ec82db4e-9368-44bb-aeec-8955337cfba4",
-        ""
-      ],
-      [
-        "pin_to_pin|4203700|3086100|b97ca66d-5a2e-4097-bb59-0bf7d644c2b0|2e53586c-5ba8-42df-95f2-98ef5079fe61|/ec82db4e-9368-44bb-aeec-8955337cfba4|/ec82db4e-9368-44bb-aeec-8955337cfba4|/ec82db4e-9368-44bb-aeec-8955337cfba4",
-        ""
-      ]
-    ],
+    "erc_exclusions": [],
     "meta": {
       "version": 0
     },
@@ -566,13 +529,28 @@
         "microvia_drill": 0.1,
         "name": "Default",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": -1,
+        "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.15,
+        "track_width": 0.2,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
       }
     ],
     "meta": {
@@ -582,316 +560,20 @@
     "netclass_assignments": {},
     "netclass_patterns": [
       {
-        "netclass": "Default",
+        "netclass": "Power",
         "pattern": "GND"
       },
       {
-        "netclass": "Default",
-        "pattern": "+3V"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG-OUT"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "TXCAN"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "RXCAN"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "2"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$7"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$8"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/CS"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SCK"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SDI"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SDO"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "OSC_"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "INT"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "TXCAN_2"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "RXCAN_2"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$17"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$18"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$19"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/CS_2"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SCK_2"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SDI_2"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SDO_2"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "INT_2"
-      },
-      {
-        "netclass": "Default",
+        "netclass": "Power",
         "pattern": "+5V"
       },
       {
-        "netclass": "Default",
+        "netclass": "Power",
+        "pattern": "+3V"
+      },
+      {
+        "netclass": "Power",
         "pattern": "+3V3_PI"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "OSC_2"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "GPIO2"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "GPIO3"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "GPIO4"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "GPIO5"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "GPIO26"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "GPIO16"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "GPIO13"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "GPIO12"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "CANH"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "CANL"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "CANH_2"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "CANL_2"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$44"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$17_2"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$18_2"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$19_2"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "IN1+"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "IN1-"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "IN2+"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "IN2-"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$28"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$29"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$30"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$31"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "IN1+_2"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "IN1-_2"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "IN2+_2"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "IN2-_2"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "1"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$43"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$44_2"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$45"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$86"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$87"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$88"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$89"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$90"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "CANX"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "LOAD1"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "LOAD2"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "LOAD1_2"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "LOAD2_2"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "LOAD2_3"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "LOAD1_3"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "LOAD2_4"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "LOAD1_4"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$103"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$104"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$105"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$106"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "SIG$107"
       }
     ]
   },
@@ -1024,7 +706,7 @@
     "meta": {
       "version": 1
     },
-    "page_layout_descr_file": "empty.kicad_wks",
+    "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
     "subpart_first_id": 65,
@@ -1032,23 +714,18 @@
     "top_level_sheets": [
       {
         "filename": "canHat-Onlogic_2.kicad_sch",
-        "name": "<unbenannt>",
-        "uuid": "ec82db4e-9368-44bb-aeec-8955337cfba4"
+        "name": "canHat-Onlogic_2",
+        "uuid": "00000000-0000-0000-0000-000000000000"
       }
     ],
-    "used_designators": "#FLG1-8,#PWR1-4,#REF8-11,#REF45,C18-19,JP1-4,R17-22",
+    "used_designators": "",
     "variants": [
       {
         "name": "<unbenannt>"
       }
     ]
   },
-  "sheets": [
-    [
-      "ec82db4e-9368-44bb-aeec-8955337cfba4",
-      "<unbenannt>"
-    ]
-  ],
+  "sheets": [],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
