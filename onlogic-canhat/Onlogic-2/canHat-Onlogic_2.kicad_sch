@@ -467,111 +467,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "canHat-Onlogic_2-eagle-import:!GND"
-			(power global)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#REF"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at -2.675 -5.29 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.5 1.275)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "GND-Referenz mit wählbarem Signalnamen"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "!GND_1_0"
-				(rectangle
-					(start -1.905 -3.175)
-					(end 1.905 -2.54)
-					(stroke
-						(width -0.0001)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(pin power_in line
-					(at 0 0 270)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "canHat-Onlogic_2-eagle-import:!SIG-OUT_135"
 			(power global)
 			(exclude_from_sim no)
@@ -1916,135 +1811,6 @@
 					(at 0 0 90)
 					(length 2.54)
 					(name "+3V"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "canHat-Onlogic_2-eagle-import:+5V"
-			(power global)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#REF"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 1.77 4.33 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.5 1.275)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Referenz +5V"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+5V_1_0"
-				(polyline
-					(pts
-						(xy -0.635 3.81) (xy 0.635 3.81)
-					)
-					(stroke
-						(width 0.3)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 4.445) (xy 0 3.175)
-					)
-					(stroke
-						(width 0.3)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 3.81)
-					(radius 1.27)
-					(stroke
-						(width 0.3)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin power_in line
-					(at 0 0 90)
-					(length 2.54)
-					(name "+5V"
 						(effects
 							(font
 								(size 0 0)
@@ -5357,111 +5123,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "canHat-Onlogic_2-eagle-import:GND"
-			(power global)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#REF"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Referenz GND"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "GND_1_0"
-				(rectangle
-					(start -1.905 -3.175)
-					(end 1.905 -2.54)
-					(stroke
-						(width -0.0001)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(pin power_in line
-					(at 0 0 270)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "canHat-Onlogic_2-eagle-import:ISO1212DBQ"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -7853,6 +7514,375 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:+5V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 181.61 182.88)
@@ -7879,13 +7909,13 @@
 		(uuid "0cf0d3ed-fe76-470a-b28f-28601347495c")
 	)
 	(junction
-		(at 408.94 69.85)
+		(at 411.48 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0e7b2b39-a949-4e50-8f5e-e732391dc2af")
 	)
 	(junction
-		(at 430.53 74.93)
+		(at 431.8 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0f6d3105-a148-44c0-8e6d-09c3c6f22f79")
@@ -7895,6 +7925,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0ff7d676-18ea-45c0-b75d-c4f7fec5fa52")
+	)
+	(junction
+		(at 388.62 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "11634618-25f1-499f-a067-a60f9e0bf997")
 	)
 	(junction
 		(at 391.16 62.23)
@@ -7945,19 +7981,31 @@
 		(uuid "2b1ac493-5e20-4df3-9fa8-67bfae0940da")
 	)
 	(junction
+		(at 386.08 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2db378b3-a78e-41a2-8537-d6337863d1ee")
+	)
+	(junction
 		(at 571.5 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2dbbe688-cac8-4660-a024-f3a95184c32d")
 	)
 	(junction
-		(at 283.21 209.55)
+		(at 281.94 208.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3b2aaa4c-2ca5-452e-b16e-36927aafe555")
 	)
 	(junction
-		(at 283.21 189.23)
+		(at 386.08 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4074bbe3-d41f-453d-b52a-1f3f7e68a80c")
+	)
+	(junction
+		(at 281.94 187.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "42375fb2-009e-4146-8dbe-1c662895318e")
@@ -7969,7 +8017,13 @@
 		(uuid "4a1b852f-94d2-4b52-9220-65f7cd23ec74")
 	)
 	(junction
-		(at 287.02 173.99)
+		(at 281.94 223.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4d86134a-e726-44ad-816c-aaa6baa0fa3e")
+	)
+	(junction
+		(at 285.75 172.72)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5160de1c-f7ba-4f7c-8e1c-ffe5aec22ba8")
@@ -7993,7 +8047,7 @@
 		(uuid "5948a535-b842-4488-be4d-89a69e5ba0e0")
 	)
 	(junction
-		(at 298.45 204.47)
+		(at 297.18 203.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5c499779-19d9-4b4e-81ff-b5b29ed368d6")
@@ -8005,7 +8059,7 @@
 		(uuid "725fdad9-3511-4b2c-ac07-9e9c4c795dfe")
 	)
 	(junction
-		(at 283.21 196.85)
+		(at 281.94 195.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "731e7b22-4166-4a24-8737-e70a9ca4c8f1")
@@ -8023,6 +8077,12 @@
 		(uuid "758dea1d-7f6e-40a7-874e-c0620be875b4")
 	)
 	(junction
+		(at 137.16 171.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "774a0f5e-e2a8-42e1-b1b4-6eb2d054d053")
+	)
+	(junction
 		(at 571.5 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8035,7 +8095,7 @@
 		(uuid "79ec4340-4a68-4fc6-a7a5-57c8a0f8dda9")
 	)
 	(junction
-		(at 140.97 172.72)
+		(at 137.16 172.72)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7c82b438-f721-4111-80da-4fbea975e688")
@@ -8065,7 +8125,7 @@
 		(uuid "9ed82152-1e55-4370-8499-befb867aed31")
 	)
 	(junction
-		(at 298.45 222.25)
+		(at 297.18 220.98)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9f6bd773-2b4f-473b-88a0-69f6681dd59e")
@@ -8077,7 +8137,7 @@
 		(uuid "a71bda85-7386-49ea-ba3e-462f630b2551")
 	)
 	(junction
-		(at 412.75 77.47)
+		(at 414.02 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a8ea8f10-12a5-48a0-8821-06054de40f16")
@@ -8093,6 +8153,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ae6e37e0-4897-43b7-a53e-20674cba861a")
+	)
+	(junction
+		(at 281.94 172.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b6ab97ab-02d7-46c9-9d53-c0f78c183eb0")
 	)
 	(junction
 		(at 528.32 48.26)
@@ -8137,7 +8203,7 @@
 		(uuid "dcdea51a-1e48-4439-ac33-790cf58e63f6")
 	)
 	(junction
-		(at 140.97 182.88)
+		(at 137.16 182.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dd4d0145-92ee-406d-9f54-6e1c885a8f88")
@@ -8155,16 +8221,22 @@
 		(uuid "ddc69200-d5b1-4524-bb7a-9b3cf8e2f67c")
 	)
 	(junction
-		(at 391.16 72.39)
+		(at 393.7 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "de694344-789e-4d82-856c-c894b3e6ffdd")
 	)
 	(junction
-		(at 283.21 214.63)
+		(at 281.94 213.36)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "de6a5484-3be4-4b9d-b757-50c66ced4b38")
+	)
+	(junction
+		(at 389.89 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e19dc589-068e-42b4-bc3d-8e4f29748daa")
 	)
 	(junction
 		(at 394.97 154.94)
@@ -8185,19 +8257,15 @@
 		(uuid "f109e919-eb91-4911-9428-7e048e7c9b0b")
 	)
 	(no_connect
-		(at 287.02 222.25)
+		(at 285.75 220.98)
 		(uuid "03141dde-43e7-401c-8070-e79ee832c71c")
 	)
 	(no_connect
-		(at 294.64 179.07)
+		(at 293.37 177.8)
 		(uuid "0af968ba-d813-41f2-b4f1-190cbd57d3b0")
 	)
 	(no_connect
-		(at 547.37 185.42)
-		(uuid "188749a6-e41f-450a-b390-865d99d863ba")
-	)
-	(no_connect
-		(at 287.02 191.77)
+		(at 285.75 190.5)
 		(uuid "192273df-b4ba-41af-94c5-e49f72337c38")
 	)
 	(no_connect
@@ -8205,7 +8273,7 @@
 		(uuid "1bd2154f-2664-4a77-a217-cec8e5430ad8")
 	)
 	(no_connect
-		(at 294.64 176.53)
+		(at 293.37 175.26)
 		(uuid "252ce545-803f-4ac4-b71f-3306f231f410")
 	)
 	(no_connect
@@ -8213,7 +8281,7 @@
 		(uuid "30070f14-e2ea-434c-b6ee-45a2da68b96b")
 	)
 	(no_connect
-		(at 294.64 217.17)
+		(at 293.37 215.9)
 		(uuid "3268d2cf-3166-48eb-a2c3-acf1ee385ce5")
 	)
 	(no_connect
@@ -8225,11 +8293,11 @@
 		(uuid "49bcb653-3b91-4696-97db-b077dd996461")
 	)
 	(no_connect
-		(at 294.64 194.31)
+		(at 293.37 193.04)
 		(uuid "580b9ddf-8130-4ad8-b8e6-2bcf42fd2b23")
 	)
 	(no_connect
-		(at 294.64 207.01)
+		(at 293.37 205.74)
 		(uuid "5eaa2b0b-7cc4-4f17-94d0-f29ddb290266")
 	)
 	(no_connect
@@ -8237,7 +8305,7 @@
 		(uuid "6f44ec49-98ae-4619-869d-08065345d5c7")
 	)
 	(no_connect
-		(at 294.64 186.69)
+		(at 293.37 185.42)
 		(uuid "80c2f832-750e-4be9-9410-5f01011befea")
 	)
 	(no_connect
@@ -8253,7 +8321,7 @@
 		(uuid "a306ca1a-0c3d-484e-8038-1de02da1b0ca")
 	)
 	(no_connect
-		(at 287.02 207.01)
+		(at 285.75 205.74)
 		(uuid "a6b31403-d6c0-4d3b-b666-e5cb2f2776fb")
 	)
 	(no_connect
@@ -8261,7 +8329,7 @@
 		(uuid "a927f39a-9655-4480-82f1-1d3cffdc1ae4")
 	)
 	(no_connect
-		(at 287.02 217.17)
+		(at 285.75 215.9)
 		(uuid "ace77117-1be7-4afe-b2bf-25c13f6fd48e")
 	)
 	(no_connect
@@ -8269,11 +8337,11 @@
 		(uuid "b214b255-7e63-4de3-9624-6e6b7a64c41a")
 	)
 	(no_connect
-		(at 287.02 219.71)
+		(at 285.75 218.44)
 		(uuid "b97f86b2-da2d-4eaa-889c-980f42e847ed")
 	)
 	(no_connect
-		(at 287.02 186.69)
+		(at 285.75 185.42)
 		(uuid "c6816ee7-93db-4f61-afb2-a37a9f6656fd")
 	)
 	(no_connect
@@ -8293,11 +8361,11 @@
 		(uuid "d0274a34-7daa-4ae4-a76b-7f3b77bc3f58")
 	)
 	(no_connect
-		(at 287.02 184.15)
+		(at 285.75 182.88)
 		(uuid "d3940d95-21d7-4172-92ce-390b9f258afc")
 	)
 	(no_connect
-		(at 287.02 181.61)
+		(at 285.75 180.34)
 		(uuid "d41604c4-70aa-4dfd-a841-87b47cf025de")
 	)
 	(no_connect
@@ -8360,7 +8428,7 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 204.47) (xy 298.45 204.47)
+			(xy 293.37 203.2) (xy 297.18 203.2)
 		)
 		(stroke
 			(width 0)
@@ -8387,6 +8455,16 @@
 			(type default)
 		)
 		(uuid "0960b045-1c73-441e-860d-7baa10640e9e")
+	)
+	(wire
+		(pts
+			(xy 490.22 238.76) (xy 490.22 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ad0b6ce-fb61-4ff0-9932-c73e0c8d3ca0")
 	)
 	(wire
 		(pts
@@ -8450,17 +8528,17 @@
 	)
 	(wire
 		(pts
-			(xy 387.35 67.31) (xy 412.75 67.31)
+			(xy 365.76 99.06) (xy 365.76 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0fceb7dc-46bb-4b9f-9419-fc84c19df28c")
+		(uuid "1128c302-4d4a-4658-aa02-71a3a10288f8")
 	)
 	(wire
 		(pts
-			(xy 140.97 171.45) (xy 140.97 172.72)
+			(xy 137.16 171.45) (xy 137.16 172.72)
 		)
 		(stroke
 			(width 0)
@@ -8520,7 +8598,17 @@
 	)
 	(wire
 		(pts
-			(xy 283.21 179.07) (xy 283.21 189.23)
+			(xy 389.89 72.39) (xy 389.89 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19aaff32-f1f8-4ec1-b10a-324b800f0596")
+	)
+	(wire
+		(pts
+			(xy 281.94 177.8) (xy 281.94 187.96)
 		)
 		(stroke
 			(width 0)
@@ -8540,16 +8628,6 @@
 	)
 	(wire
 		(pts
-			(xy 516.89 205.74) (xy 516.89 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b038080-7b68-40a6-a6c9-d083c528a6a2")
-	)
-	(wire
-		(pts
 			(xy 369.57 278.13) (xy 369.57 287.02)
 		)
 		(stroke
@@ -8560,7 +8638,7 @@
 	)
 	(wire
 		(pts
-			(xy 412.75 77.47) (xy 412.75 86.36)
+			(xy 414.02 77.47) (xy 414.02 86.36)
 		)
 		(stroke
 			(width 0)
@@ -8570,7 +8648,7 @@
 	)
 	(wire
 		(pts
-			(xy 287.02 173.99) (xy 287.02 176.53)
+			(xy 285.75 172.72) (xy 285.75 175.26)
 		)
 		(stroke
 			(width 0)
@@ -8600,7 +8678,7 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 173.99) (xy 298.45 173.99)
+			(xy 293.37 172.72) (xy 303.53 172.72)
 		)
 		(stroke
 			(width 0)
@@ -8630,6 +8708,16 @@
 	)
 	(wire
 		(pts
+			(xy 388.62 62.23) (xy 391.16 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a637bf4-e19e-4d5a-90c1-d24220d6ddcd")
+	)
+	(wire
+		(pts
 			(xy 519.43 29.21) (xy 519.43 38.1)
 		)
 		(stroke
@@ -8650,7 +8738,7 @@
 	)
 	(wire
 		(pts
-			(xy 283.21 189.23) (xy 283.21 196.85)
+			(xy 281.94 187.96) (xy 281.94 195.58)
 		)
 		(stroke
 			(width 0)
@@ -8670,7 +8758,7 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 194.31) (xy 287.02 194.31)
+			(xy 276.86 193.04) (xy 285.75 193.04)
 		)
 		(stroke
 			(width 0)
@@ -8690,7 +8778,7 @@
 	)
 	(wire
 		(pts
-			(xy 387.35 74.93) (xy 430.53 74.93)
+			(xy 383.54 74.93) (xy 431.8 74.93)
 		)
 		(stroke
 			(width 0)
@@ -8700,13 +8788,13 @@
 	)
 	(wire
 		(pts
-			(xy 375.92 152.4) (xy 375.92 147.32)
+			(xy 276.86 223.52) (xy 281.94 223.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2f255f18-db12-4e44-9cc1-592217751d1e")
+		(uuid "31b124c6-ab15-4933-9dab-a4a524f991f2")
 	)
 	(wire
 		(pts
@@ -8800,17 +8888,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 147.32) (xy 375.92 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3844e915-881e-43f2-bfbc-82a5d1e62fba")
-	)
-	(wire
-		(pts
-			(xy 294.64 196.85) (xy 303.53 196.85)
+			(xy 293.37 195.58) (xy 302.26 195.58)
 		)
 		(stroke
 			(width 0)
@@ -8820,7 +8898,7 @@
 	)
 	(wire
 		(pts
-			(xy 283.21 196.85) (xy 283.21 209.55)
+			(xy 281.94 195.58) (xy 281.94 208.28)
 		)
 		(stroke
 			(width 0)
@@ -8830,7 +8908,7 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 209.55) (xy 303.53 209.55)
+			(xy 293.37 208.28) (xy 302.26 208.28)
 		)
 		(stroke
 			(width 0)
@@ -8840,23 +8918,13 @@
 	)
 	(wire
 		(pts
-			(xy 430.53 74.93) (xy 430.53 86.36)
+			(xy 431.8 74.93) (xy 431.8 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "3be6964d-78f2-492c-b41a-2f2bd7cd4192")
-	)
-	(wire
-		(pts
-			(xy 556.26 205.74) (xy 516.89 205.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ca56a81-b41d-4ed1-8380-14750fc6dfce")
 	)
 	(wire
 		(pts
@@ -8880,7 +8948,7 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 181.61) (xy 303.53 181.61)
+			(xy 293.37 180.34) (xy 302.26 180.34)
 		)
 		(stroke
 			(width 0)
@@ -8900,7 +8968,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 172.72) (xy 140.97 172.72)
+			(xy 134.62 172.72) (xy 137.16 172.72)
 		)
 		(stroke
 			(width 0)
@@ -8940,7 +9008,7 @@
 	)
 	(wire
 		(pts
-			(xy 298.45 204.47) (xy 298.45 222.25)
+			(xy 297.18 203.2) (xy 297.18 220.98)
 		)
 		(stroke
 			(width 0)
@@ -8967,6 +9035,16 @@
 			(type default)
 		)
 		(uuid "43780eb6-bbe2-4b2d-a819-fd45b8c763c6")
+	)
+	(wire
+		(pts
+			(xy 518.16 213.36) (xy 518.16 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43f799d3-95f8-46e7-b572-21e73d5c3fde")
 	)
 	(wire
 		(pts
@@ -9010,6 +9088,16 @@
 	)
 	(wire
 		(pts
+			(xy 137.16 171.45) (xy 146.05 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "470100fc-e767-4bab-afce-00d07c03d7c1")
+	)
+	(wire
+		(pts
 			(xy 519.43 106.68) (xy 541.02 106.68)
 		)
 		(stroke
@@ -9020,7 +9108,7 @@
 	)
 	(wire
 		(pts
-			(xy 515.62 264.16) (xy 543.56 264.16)
+			(xy 515.62 266.7) (xy 543.56 266.7)
 		)
 		(stroke
 			(width 0)
@@ -9030,13 +9118,43 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 199.39) (xy 287.02 199.39)
+			(xy 368.3 140.97) (xy 368.3 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49d517cd-8a9c-4c50-b2f1-01d9abd24d5d")
+	)
+	(wire
+		(pts
+			(xy 276.86 198.12) (xy 285.75 198.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "4a770b45-d47c-45a1-8488-7640e2ad7f1c")
+	)
+	(wire
+		(pts
+			(xy 365.76 109.22) (xy 365.76 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ae629e9-65ed-41e1-af76-43d26344fff3")
+	)
+	(wire
+		(pts
+			(xy 487.68 167.64) (xy 490.22 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4aec2bc1-1707-4250-bcc7-7e99a0571971")
 	)
 	(wire
 		(pts
@@ -9070,7 +9188,7 @@
 	)
 	(wire
 		(pts
-			(xy 283.21 209.55) (xy 283.21 214.63)
+			(xy 281.94 208.28) (xy 281.94 213.36)
 		)
 		(stroke
 			(width 0)
@@ -9080,13 +9198,33 @@
 	)
 	(wire
 		(pts
-			(xy 283.21 214.63) (xy 283.21 231.14)
+			(xy 281.94 213.36) (xy 281.94 223.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "51a71ac1-5f6e-4503-a908-1ff2fd3ac73e")
+	)
+	(wire
+		(pts
+			(xy 556.26 213.36) (xy 518.16 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51c37f08-7b77-4de5-855e-bb53c0c4a799")
+	)
+	(wire
+		(pts
+			(xy 281.94 223.52) (xy 281.94 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51d89474-ed59-4ee9-b07d-1729540f057d")
 	)
 	(wire
 		(pts
@@ -9150,7 +9288,7 @@
 	)
 	(wire
 		(pts
-			(xy 298.45 184.15) (xy 298.45 204.47)
+			(xy 297.18 182.88) (xy 297.18 203.2)
 		)
 		(stroke
 			(width 0)
@@ -9170,13 +9308,13 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 154.94) (xy 368.3 154.94)
+			(xy 383.54 62.23) (xy 388.62 62.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "58b14c49-7173-4760-ac1c-1b62613c7d84")
+		(uuid "5828f08f-3ba6-42d0-915f-46118cd12f98")
 	)
 	(wire
 		(pts
@@ -9260,6 +9398,16 @@
 	)
 	(wire
 		(pts
+			(xy 389.89 72.39) (xy 434.34 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61c956c5-4ae7-4d15-9662-0ae888cf80b4")
+	)
+	(wire
+		(pts
 			(xy 394.97 149.86) (xy 394.97 152.4)
 		)
 		(stroke
@@ -9280,7 +9428,7 @@
 	)
 	(wire
 		(pts
-			(xy 298.45 222.25) (xy 298.45 231.14)
+			(xy 297.18 220.98) (xy 297.18 229.87)
 		)
 		(stroke
 			(width 0)
@@ -9300,6 +9448,16 @@
 	)
 	(wire
 		(pts
+			(xy 515.62 223.52) (xy 518.16 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65933600-1a54-4852-b6da-d8ff32136387")
+	)
+	(wire
+		(pts
 			(xy 54.61 276.86) (xy 54.61 284.48)
 		)
 		(stroke
@@ -9307,6 +9465,16 @@
 			(type default)
 		)
 		(uuid "65b04d66-b671-4a38-8d29-d1012d5fd57d")
+	)
+	(wire
+		(pts
+			(xy 386.08 55.88) (xy 386.08 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66912759-ce7d-4246-91a6-803eff5a05d2")
 	)
 	(wire
 		(pts
@@ -9320,23 +9488,23 @@
 	)
 	(wire
 		(pts
-			(xy 556.26 203.2) (xy 556.26 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66e5cbbd-8f80-4753-a0ab-979bb65d49eb")
-	)
-	(wire
-		(pts
-			(xy 515.62 248.92) (xy 533.4 248.92)
+			(xy 515.62 251.46) (xy 533.4 251.46)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "67312776-ae7c-4cd3-b9bc-769fd9cb9500")
+	)
+	(wire
+		(pts
+			(xy 487.68 177.8) (xy 487.68 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a3dbedb-16f4-41ee-829b-313e250d2fc4")
 	)
 	(wire
 		(pts
@@ -9370,6 +9538,16 @@
 	)
 	(wire
 		(pts
+			(xy 386.08 77.47) (xy 386.08 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ca16c21-e555-4c04-8ca2-b3e6b33c42d7")
+	)
+	(wire
+		(pts
 			(xy 412.75 109.22) (xy 435.61 109.22)
 		)
 		(stroke
@@ -9380,7 +9558,7 @@
 	)
 	(wire
 		(pts
-			(xy 556.26 168.91) (xy 516.89 168.91)
+			(xy 515.62 167.64) (xy 556.26 167.64)
 		)
 		(stroke
 			(width 0)
@@ -9397,6 +9575,16 @@
 			(type default)
 		)
 		(uuid "6fdfc934-6912-4b6d-aef2-5ad2bf11101a")
+	)
+	(wire
+		(pts
+			(xy 388.62 54.61) (xy 388.62 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7003d72d-be4c-44da-a680-f6f5885ea1d9")
 	)
 	(wire
 		(pts
@@ -9490,7 +9678,7 @@
 	)
 	(wire
 		(pts
-			(xy 387.35 64.77) (xy 430.53 64.77)
+			(xy 383.54 64.77) (xy 430.53 64.77)
 		)
 		(stroke
 			(width 0)
@@ -9510,6 +9698,16 @@
 	)
 	(wire
 		(pts
+			(xy 487.68 205.74) (xy 487.68 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a27395d-5937-470d-b2d9-8458f62ef8be")
+	)
+	(wire
+		(pts
 			(xy 222.25 243.84) (xy 228.6 243.84)
 		)
 		(stroke
@@ -9520,7 +9718,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 180.34) (xy 140.97 182.88)
+			(xy 137.16 180.34) (xy 137.16 182.88)
 		)
 		(stroke
 			(width 0)
@@ -9540,7 +9738,7 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 212.09) (xy 303.53 212.09)
+			(xy 293.37 210.82) (xy 302.26 210.82)
 		)
 		(stroke
 			(width 0)
@@ -9600,7 +9798,7 @@
 	)
 	(wire
 		(pts
-			(xy 387.35 59.69) (xy 408.94 59.69)
+			(xy 383.54 59.69) (xy 408.94 59.69)
 		)
 		(stroke
 			(width 0)
@@ -9610,13 +9808,33 @@
 	)
 	(wire
 		(pts
-			(xy 387.35 77.47) (xy 412.75 77.47)
+			(xy 556.26 167.64) (xy 556.26 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "827fa72c-c50b-4373-b4b9-96e4d254d047")
+	)
+	(wire
+		(pts
+			(xy 383.54 77.47) (xy 386.08 77.47)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "82db7e02-cc5e-4d79-9b64-730b0f98d671")
+	)
+	(wire
+		(pts
+			(xy 368.3 151.13) (xy 368.3 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85efee34-487e-4102-8dec-be0c2793e2ea")
 	)
 	(wire
 		(pts
@@ -9627,6 +9845,16 @@
 			(type default)
 		)
 		(uuid "863bf2c5-a02c-432f-ab35-135a4d87dcf6")
+	)
+	(wire
+		(pts
+			(xy 386.08 77.47) (xy 434.34 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8718733b-d03d-4fe1-a184-adaab1bab023")
 	)
 	(wire
 		(pts
@@ -9680,6 +9908,16 @@
 	)
 	(wire
 		(pts
+			(xy 487.68 223.52) (xy 490.22 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8cf9b254-565e-4c52-b3ae-50d096715236")
+	)
+	(wire
+		(pts
 			(xy 393.7 111.76) (xy 435.61 111.76)
 		)
 		(stroke
@@ -9700,6 +9938,16 @@
 	)
 	(wire
 		(pts
+			(xy 368.3 162.56) (xy 368.3 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f2e0786-9c4d-420a-ac9a-3d134b488586")
+	)
+	(wire
+		(pts
 			(xy 166.37 231.14) (xy 171.45 231.14)
 		)
 		(stroke
@@ -9710,7 +9958,7 @@
 	)
 	(wire
 		(pts
-			(xy 543.56 264.16) (xy 543.56 220.98)
+			(xy 543.56 266.7) (xy 543.56 220.98)
 		)
 		(stroke
 			(width 0)
@@ -9770,7 +10018,7 @@
 	)
 	(wire
 		(pts
-			(xy 283.21 189.23) (xy 287.02 189.23)
+			(xy 281.94 187.96) (xy 285.75 187.96)
 		)
 		(stroke
 			(width 0)
@@ -9790,7 +10038,7 @@
 	)
 	(wire
 		(pts
-			(xy 283.21 173.99) (xy 287.02 173.99)
+			(xy 281.94 172.72) (xy 285.75 172.72)
 		)
 		(stroke
 			(width 0)
@@ -9800,7 +10048,7 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 212.09) (xy 287.02 212.09)
+			(xy 276.86 210.82) (xy 285.75 210.82)
 		)
 		(stroke
 			(width 0)
@@ -9810,7 +10058,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 172.72) (xy 104.14 172.72)
+			(xy 109.22 172.72) (xy 104.14 172.72)
 		)
 		(stroke
 			(width 0)
@@ -9870,7 +10118,17 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 204.47) (xy 287.02 204.47)
+			(xy 490.22 210.82) (xy 490.22 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b312bb8-7a4c-4867-88be-5915d91e2093")
+	)
+	(wire
+		(pts
+			(xy 276.86 203.2) (xy 285.75 203.2)
 		)
 		(stroke
 			(width 0)
@@ -9880,7 +10138,7 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 201.93) (xy 287.02 201.93)
+			(xy 276.86 200.66) (xy 285.75 200.66)
 		)
 		(stroke
 			(width 0)
@@ -9890,7 +10148,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 182.88) (xy 135.89 182.88)
+			(xy 137.16 182.88) (xy 134.62 182.88)
 		)
 		(stroke
 			(width 0)
@@ -9900,7 +10158,7 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 184.15) (xy 298.45 184.15)
+			(xy 293.37 182.88) (xy 297.18 182.88)
 		)
 		(stroke
 			(width 0)
@@ -9910,13 +10168,13 @@
 	)
 	(wire
 		(pts
-			(xy 378.46 114.3) (xy 381 114.3)
+			(xy 490.22 266.7) (xy 490.22 271.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a126c408-5c7b-4592-a1de-838906f1a002")
+		(uuid "a2f6c210-f5dc-4b18-b366-09f2802bbd54")
 	)
 	(wire
 		(pts
@@ -9927,16 +10185,6 @@
 			(type default)
 		)
 		(uuid "a3aad7f0-478c-4779-8571-8b9f55d6c057")
-	)
-	(wire
-		(pts
-			(xy 110.49 163.83) (xy 110.49 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3aef143-c8a4-452c-a15b-3e828efb6288")
 	)
 	(wire
 		(pts
@@ -9960,6 +10208,16 @@
 	)
 	(wire
 		(pts
+			(xy 490.22 182.88) (xy 490.22 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9562c08-5c87-4990-b811-508e71d6d101")
+	)
+	(wire
+		(pts
 			(xy 391.16 54.61) (xy 391.16 62.23)
 		)
 		(stroke
@@ -9980,13 +10238,33 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 222.25) (xy 298.45 222.25)
+			(xy 293.37 220.98) (xy 297.18 220.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ac91bc3a-15cd-49f4-8adf-15cbdf06953b")
+	)
+	(wire
+		(pts
+			(xy 521.97 182.88) (xy 521.97 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acf15a62-f8da-46f7-a0c2-66e2f12ef83e")
+	)
+	(wire
+		(pts
+			(xy 275.59 172.72) (xy 281.94 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acf879a3-75e5-4197-a096-ade86bd3c01b")
 	)
 	(wire
 		(pts
@@ -10000,7 +10278,7 @@
 	)
 	(wire
 		(pts
-			(xy 430.53 74.93) (xy 434.34 74.93)
+			(xy 431.8 74.93) (xy 434.34 74.93)
 		)
 		(stroke
 			(width 0)
@@ -10020,16 +10298,6 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 106.68) (xy 377.19 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b150a812-9bc2-47a0-bcf3-7e6bde09c3aa")
-	)
-	(wire
-		(pts
 			(xy 494.03 53.34) (xy 511.81 53.34)
 		)
 		(stroke
@@ -10040,7 +10308,7 @@
 	)
 	(wire
 		(pts
-			(xy 391.16 72.39) (xy 391.16 86.36)
+			(xy 393.7 72.39) (xy 393.7 86.36)
 		)
 		(stroke
 			(width 0)
@@ -10070,7 +10338,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 190.5) (xy 140.97 182.88)
+			(xy 137.16 190.5) (xy 137.16 182.88)
 		)
 		(stroke
 			(width 0)
@@ -10090,6 +10358,16 @@
 	)
 	(wire
 		(pts
+			(xy 556.26 205.74) (xy 521.97 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5c7175e-365f-4cb9-ae36-7f777e60a862")
+	)
+	(wire
+		(pts
 			(xy 528.32 48.26) (xy 528.32 50.8)
 		)
 		(stroke
@@ -10100,7 +10378,7 @@
 	)
 	(wire
 		(pts
-			(xy 521.97 215.9) (xy 521.97 237.49)
+			(xy 521.97 215.9) (xy 521.97 238.76)
 		)
 		(stroke
 			(width 0)
@@ -10110,7 +10388,7 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 214.63) (xy 303.53 214.63)
+			(xy 293.37 213.36) (xy 302.26 213.36)
 		)
 		(stroke
 			(width 0)
@@ -10130,23 +10408,33 @@
 	)
 	(wire
 		(pts
-			(xy 515.62 213.36) (xy 556.26 213.36)
+			(xy 386.08 67.31) (xy 412.75 67.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b8fcd3a1-d3f4-4fa9-bd77-be027bdafec3")
+		(uuid "ba9aca30-d799-48a3-89a1-176632c08d79")
 	)
 	(wire
 		(pts
-			(xy 387.35 72.39) (xy 391.16 72.39)
+			(xy 383.54 72.39) (xy 389.89 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "bbda581c-2bf5-480f-b5fd-ca302f81d994")
+	)
+	(wire
+		(pts
+			(xy 487.68 261.62) (xy 487.68 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc7d4d24-a25f-4272-8c4b-a9e4ee4cdd9b")
 	)
 	(wire
 		(pts
@@ -10210,13 +10498,13 @@
 	)
 	(wire
 		(pts
-			(xy 377.19 111.76) (xy 377.19 106.68)
+			(xy 109.22 177.8) (xy 109.22 193.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c11c949d-6d4a-4949-a212-7b4fbc571356")
+		(uuid "c1ac509f-33e1-4288-b639-4afeb1f7eda8")
 	)
 	(wire
 		(pts
@@ -10260,7 +10548,7 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 199.39) (xy 303.53 199.39)
+			(xy 293.37 198.12) (xy 302.26 198.12)
 		)
 		(stroke
 			(width 0)
@@ -10280,13 +10568,13 @@
 	)
 	(wire
 		(pts
-			(xy 391.16 72.39) (xy 434.34 72.39)
+			(xy 487.68 251.46) (xy 490.22 251.46)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c8aea0fa-f3d9-4dfc-ac6b-73e0d7066349")
+		(uuid "c7fd5593-fc79-4880-b9e8-87fd5700be9d")
 	)
 	(wire
 		(pts
@@ -10310,17 +10598,7 @@
 	)
 	(wire
 		(pts
-			(xy 378.46 154.94) (xy 381 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cbf13099-2f92-4bab-ad9b-0eab36c04cc1")
-	)
-	(wire
-		(pts
-			(xy 515.62 208.28) (xy 515.62 195.58)
+			(xy 515.62 195.58) (xy 515.62 208.28)
 		)
 		(stroke
 			(width 0)
@@ -10340,7 +10618,7 @@
 	)
 	(wire
 		(pts
-			(xy 283.21 196.85) (xy 287.02 196.85)
+			(xy 281.94 195.58) (xy 285.75 195.58)
 		)
 		(stroke
 			(width 0)
@@ -10360,7 +10638,7 @@
 	)
 	(wire
 		(pts
-			(xy 521.97 237.49) (xy 515.62 237.49)
+			(xy 521.97 238.76) (xy 515.62 238.76)
 		)
 		(stroke
 			(width 0)
@@ -10410,7 +10688,7 @@
 	)
 	(wire
 		(pts
-			(xy 533.4 248.92) (xy 533.4 218.44)
+			(xy 533.4 251.46) (xy 533.4 218.44)
 		)
 		(stroke
 			(width 0)
@@ -10430,7 +10708,17 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 201.93) (xy 303.53 201.93)
+			(xy 487.68 195.58) (xy 490.22 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d504deae-2660-45e9-8d09-3672979c7a89")
+	)
+	(wire
+		(pts
+			(xy 293.37 200.66) (xy 302.26 200.66)
 		)
 		(stroke
 			(width 0)
@@ -10450,7 +10738,17 @@
 	)
 	(wire
 		(pts
-			(xy 408.94 69.85) (xy 408.94 86.36)
+			(xy 521.97 182.88) (xy 515.62 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6d93b77-5b64-4366-a9d9-bf77c390d249")
+	)
+	(wire
+		(pts
+			(xy 411.48 69.85) (xy 411.48 86.36)
 		)
 		(stroke
 			(width 0)
@@ -10470,7 +10768,7 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 189.23) (xy 303.53 189.23)
+			(xy 293.37 187.96) (xy 302.26 187.96)
 		)
 		(stroke
 			(width 0)
@@ -10490,16 +10788,6 @@
 	)
 	(wire
 		(pts
-			(xy 381 152.4) (xy 375.92 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d8f2fcbf-3e08-4812-a5ba-7f367367f9c2")
-	)
-	(wire
-		(pts
 			(xy 412.75 161.29) (xy 424.18 161.29)
 		)
 		(stroke
@@ -10507,16 +10795,6 @@
 			(type default)
 		)
 		(uuid "d97779f1-c9e2-4436-a20d-29bf17e06e0e")
-	)
-	(wire
-		(pts
-			(xy 387.35 62.23) (xy 391.16 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "da06ca3d-4ac1-4f9f-b3cf-ab8b84644acb")
 	)
 	(wire
 		(pts
@@ -10570,7 +10848,7 @@
 	)
 	(wire
 		(pts
-			(xy 283.21 214.63) (xy 287.02 214.63)
+			(xy 281.94 213.36) (xy 285.75 213.36)
 		)
 		(stroke
 			(width 0)
@@ -10587,16 +10865,6 @@
 			(type default)
 		)
 		(uuid "ded58101-95c7-4a12-83f1-955c62702a3c")
-	)
-	(wire
-		(pts
-			(xy 381 111.76) (xy 377.19 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "df262b17-d8fc-4e26-b867-bb704ca5c816")
 	)
 	(wire
 		(pts
@@ -10650,7 +10918,7 @@
 	)
 	(wire
 		(pts
-			(xy 283.21 209.55) (xy 287.02 209.55)
+			(xy 281.94 208.28) (xy 285.75 208.28)
 		)
 		(stroke
 			(width 0)
@@ -10670,13 +10938,23 @@
 	)
 	(wire
 		(pts
-			(xy 287.02 179.07) (xy 283.21 179.07)
+			(xy 285.75 177.8) (xy 281.94 177.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "e82c89b4-0862-4af3-b8da-f380fb4f53fe")
+	)
+	(wire
+		(pts
+			(xy 383.54 67.31) (xy 386.08 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e85c3c67-9455-4ad6-8049-05dcf0c0399a")
 	)
 	(wire
 		(pts
@@ -10687,6 +10965,16 @@
 			(type default)
 		)
 		(uuid "e94525e7-df85-4d16-b849-4bd3530f6eb2")
+	)
+	(wire
+		(pts
+			(xy 365.76 120.65) (xy 365.76 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9daf12e-6e50-4f47-9d5a-8a820fdf7148")
 	)
 	(wire
 		(pts
@@ -10710,23 +10998,13 @@
 	)
 	(wire
 		(pts
-			(xy 387.35 69.85) (xy 408.94 69.85)
+			(xy 383.54 69.85) (xy 434.34 69.85)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ead7a764-39a7-4553-82d4-8441e9bcef14")
-	)
-	(wire
-		(pts
-			(xy 408.94 69.85) (xy 434.34 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb20f24d-bdfb-40f9-ba41-95e91445f4c3")
 	)
 	(wire
 		(pts
@@ -10780,23 +11058,13 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 219.71) (xy 303.53 219.71)
+			(xy 293.37 218.44) (xy 302.26 218.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "f069a4d7-6516-4f6d-9151-fd64e42e921e")
-	)
-	(wire
-		(pts
-			(xy 365.76 114.3) (xy 368.3 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f27dc08c-d04b-42d2-8361-078517800521")
 	)
 	(wire
 		(pts
@@ -10850,16 +11118,6 @@
 	)
 	(wire
 		(pts
-			(xy 412.75 77.47) (xy 434.34 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f781bfec-9ab1-4ab6-91f4-90a04df8437b")
-	)
-	(wire
-		(pts
 			(xy 422.91 109.22) (xy 422.91 120.65)
 		)
 		(stroke
@@ -10880,13 +11138,13 @@
 	)
 	(wire
 		(pts
-			(xy 515.62 222.25) (xy 515.62 213.36)
+			(xy 487.68 233.68) (xy 487.68 231.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f877cd6d-d0e8-43b7-80d4-0f50c2f373bd")
+		(uuid "f86ad011-5243-4d08-ad67-48f95d313f42")
 	)
 	(wire
 		(pts
@@ -10910,7 +11168,7 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 191.77) (xy 303.53 191.77)
+			(xy 293.37 190.5) (xy 302.26 190.5)
 		)
 		(stroke
 			(width 0)
@@ -10958,29 +11216,9 @@
 		)
 		(uuid "ff5f706d-c976-42c6-92e1-f388b066ad46")
 	)
-	(label "CAN1_H"
-		(at 365.76 147.32 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bea0851c-66b9-473a-b734-30c8e7fddf0f")
-	)
-	(label "CAN2_H"
-		(at 365.76 106.68 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cb73c09a-5ee5-471e-873e-c7ed7fcce56f")
-	)
 	(global_label "SPI0_SCK"
 		(shape bidirectional)
-		(at 303.53 201.93 0)
+		(at 302.26 200.66 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10990,7 +11228,7 @@
 		)
 		(uuid "0134075a-4810-4f97-b3f9-b3c26644e43b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 310.017 201.93 0)
+			(at 308.747 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11002,9 +11240,57 @@
 			)
 		)
 	)
+	(global_label "GPIO26"
+		(shape input)
+		(at 487.68 261.62 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "01471bb1-bbe2-44ee-9551-ea76a0e0da4b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 477.8005 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GPIO12"
+		(shape input)
+		(at 487.68 177.8 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "025fabc1-3b4a-4ffe-a5b7-88f061bbe1bd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 477.8005 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "CAN2_INT"
 		(shape bidirectional)
-		(at 278.13 194.31 180)
+		(at 276.86 193.04 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11014,7 +11300,7 @@
 		)
 		(uuid "02bec9e4-037f-46e7-b4f9-8d9ce7720af9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 270.543 194.31 0)
+			(at 269.273 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11268,7 +11554,7 @@
 	)
 	(global_label "CAN2_CS"
 		(shape bidirectional)
-		(at 278.13 204.47 180)
+		(at 276.86 203.2 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11278,7 +11564,7 @@
 		)
 		(uuid "20995c93-c95e-4c82-9535-d71ebb268c76")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 270.543 204.47 0)
+			(at 269.273 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11362,9 +11648,33 @@
 			)
 		)
 	)
+	(global_label "GPIO27"
+		(shape input)
+		(at 487.68 233.68 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "28e5ff18-6a34-4912-8488-05c78bbb296e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 477.8005 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 298.45 231.14 90)
+		(at 297.18 229.87 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11374,7 +11684,7 @@
 		)
 		(uuid "2a6e36a0-f293-4e56-a105-49eac5624139")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 298.45 224.7667 90)
+			(at 297.18 223.4967 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11383,6 +11693,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "CAN2_L"
+		(shape input)
+		(at 365.76 124.46 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2b272c1d-1ad0-4b12-8b40-7eb5b6066305")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 355.5781 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -11530,7 +11864,7 @@
 			)
 		)
 	)
-	(global_label "IN1+_2"
+	(global_label "IN3+"
 		(shape bidirectional)
 		(at 494.03 91.44 180)
 		(fields_autoplaced yes)
@@ -11580,7 +11914,7 @@
 	)
 	(global_label "GPIO6"
 		(shape bidirectional)
-		(at 303.53 212.09 0)
+		(at 302.26 210.82 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11590,7 +11924,7 @@
 		)
 		(uuid "4779c4da-cd09-44e0-82e4-73dab762f229")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 311.617 212.09 0)
+			(at 310.347 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11604,7 +11938,7 @@
 	)
 	(global_label "CAN1_CS"
 		(shape bidirectional)
-		(at 278.13 201.93 180)
+		(at 276.86 200.66 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11614,7 +11948,7 @@
 		)
 		(uuid "51d663e7-9574-4caf-b6f7-b2fe2adb9e71")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 271.593 201.93 0)
+			(at 270.323 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11676,7 +12010,7 @@
 	)
 	(global_label "CAN1_INT"
 		(shape bidirectional)
-		(at 278.13 199.39 180)
+		(at 276.86 198.12 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11686,7 +12020,7 @@
 		)
 		(uuid "5d852055-eff5-48f3-b4af-489e0c66494e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 272.343 199.39 0)
+			(at 271.073 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11724,7 +12058,7 @@
 	)
 	(global_label "GPIO26"
 		(shape bidirectional)
-		(at 303.53 219.71 0)
+		(at 302.26 218.44 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11734,7 +12068,7 @@
 		)
 		(uuid "63ccc0bd-0a08-4144-85c3-a03de9498b3e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 312.617 219.71 0)
+			(at 311.347 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11842,6 +12176,30 @@
 			)
 		)
 	)
+	(global_label "CAN1_H"
+		(shape input)
+		(at 368.3 140.97 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7af48db5-56d7-438c-9063-df912b77ad02")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 358.1181 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "CAN2_RX"
 		(shape bidirectional)
 		(at 228.6 294.64 0)
@@ -11868,7 +12226,7 @@
 	)
 	(global_label "GPIO5"
 		(shape bidirectional)
-		(at 303.53 209.55 0)
+		(at 302.26 208.28 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11878,7 +12236,7 @@
 		)
 		(uuid "7b661ce5-268c-4259-9a94-0efc39f96dd6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 311.617 209.55 0)
+			(at 310.347 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11916,7 +12274,7 @@
 	)
 	(global_label "GPIO13"
 		(shape bidirectional)
-		(at 303.53 214.63 0)
+		(at 302.26 213.36 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11926,7 +12284,7 @@
 		)
 		(uuid "7fab0cf5-955f-4215-98e0-b061bd1cc9bf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 312.617 214.63 0)
+			(at 311.347 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12023,6 +12381,30 @@
 		(uuid "910f4218-8941-4897-9454-719c9dded286")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 413.9967 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GPIO13"
+		(shape input)
+		(at 487.68 205.74 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "93b44e0e-a3ec-4ec9-a090-e2e32c420c4b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 477.8005 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12180,7 +12562,7 @@
 	)
 	(global_label "GPIO4"
 		(shape bidirectional)
-		(at 303.53 181.61 0)
+		(at 302.26 180.34 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -12190,7 +12572,7 @@
 		)
 		(uuid "aaaeb1dc-49e9-48bf-a090-5c849bb4f9e5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 311.617 181.61 0)
+			(at 310.347 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12199,6 +12581,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "CAN2_H"
+		(shape input)
+		(at 365.76 99.06 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ae64a58b-b04b-49b4-b095-fac6b467b906")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 355.5781 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -12228,7 +12634,7 @@
 	)
 	(global_label "GPIO27"
 		(shape bidirectional)
-		(at 303.53 189.23 0)
+		(at 302.26 187.96 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -12238,7 +12644,7 @@
 		)
 		(uuid "b0cac683-e393-4898-8540-f80ea91307e2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 311.617 189.23 0)
+			(at 310.347 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12276,7 +12682,7 @@
 	)
 	(global_label "+3V3_PI"
 		(shape bidirectional)
-		(at 110.49 163.83 90)
+		(at 109.22 193.04 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -12286,7 +12692,7 @@
 		)
 		(uuid "b3ffcc79-0347-45a1-b7da-8caf3fa5b5cc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.49 153.893 90)
+			(at 109.22 183.103 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12300,7 +12706,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 283.21 231.14 90)
+		(at 281.94 229.87 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -12310,7 +12716,7 @@
 		)
 		(uuid "b53ce470-aaa7-4fc3-b1b3-452684f6d43b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 283.21 224.7667 90)
+			(at 281.94 223.4967 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12348,7 +12754,7 @@
 	)
 	(global_label "+3V3_PI"
 		(shape bidirectional)
-		(at 298.45 173.99 90)
+		(at 297.18 172.72 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -12358,7 +12764,7 @@
 		)
 		(uuid "b8b9f954-71f0-4ae5-9117-7ebd99555a1b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 298.45 164.053 90)
+			(at 297.18 162.783 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12367,6 +12773,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "CAN1_L"
+		(shape input)
+		(at 368.3 166.37 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b938cae6-3e5c-4ce6-a244-2cd7b7b66bc7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 358.1181 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -12444,7 +12874,7 @@
 	)
 	(global_label "SPI0_MOSI"
 		(shape bidirectional)
-		(at 303.53 196.85 0)
+		(at 302.26 195.58 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -12454,7 +12884,7 @@
 		)
 		(uuid "cf499f7f-dcdb-46a6-907c-2a628973bd63")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 309.467 196.85 0)
+			(at 308.197 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12468,7 +12898,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 140.97 189.23 90)
+		(at 137.16 189.23 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -12478,7 +12908,7 @@
 		)
 		(uuid "d393e3ef-820b-40e8-ad4d-255dd52690e3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 140.97 182.8567 90)
+			(at 137.16 182.8567 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12514,7 +12944,7 @@
 			)
 		)
 	)
-	(global_label "IN2+_2"
+	(global_label "IN4+"
 		(shape bidirectional)
 		(at 494.03 106.68 180)
 		(fields_autoplaced yes)
@@ -12708,7 +13138,7 @@
 	)
 	(global_label "GPIO12"
 		(shape bidirectional)
-		(at 278.13 212.09 180)
+		(at 276.86 210.82 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -12718,7 +13148,7 @@
 		)
 		(uuid "f889783f-b645-4cd1-8ae6-4cd7b871f7bd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 269.043 212.09 0)
+			(at 267.773 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12756,7 +13186,7 @@
 	)
 	(global_label "GPIO22"
 		(shape bidirectional)
-		(at 303.53 191.77 0)
+		(at 302.26 190.5 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -12766,7 +13196,7 @@
 		)
 		(uuid "f9ae60a9-5677-4a07-a877-4b9e4b297b2f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 311.617 191.77 0)
+			(at 310.347 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12780,7 +13210,7 @@
 	)
 	(global_label "SPI0_MISO"
 		(shape bidirectional)
-		(at 303.53 199.39 0)
+		(at 302.26 198.12 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -12790,7 +13220,7 @@
 		)
 		(uuid "fcdc3a30-04b8-421e-adb5-fba6e534104d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 310.067 199.39 0)
+			(at 308.797 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12962,6 +13392,162 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 276.86 223.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "025bdadd-38cc-417e-bfbc-1345faba1c95")
+		(property "Reference" "#FLG03"
+			(at 276.86 221.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 276.86 218.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 276.86 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 276.86 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 276.86 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2e53586c-5ba8-42df-95f2-98ef5079fe61")
+		)
+		(instances
+			(project "canHat-Onlogic_2"
+				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 386.08 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0318b8ad-1c8e-4dfe-9261-2ec3fc071d4e")
+		(property "Reference" "#FLG07"
+			(at 386.08 53.975 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 386.08 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 386.08 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 386.08 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 386.08 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ea70c1da-8808-48a1-a442-299cc1b316fc")
+		)
+		(instances
+			(project "canHat-Onlogic_2"
+				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
+					(reference "#FLG07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "canHat-Onlogic_2-eagle-import:SIT8008BI-11-33E-40.000000")
 		(at 41.91 271.78 0)
 		(unit 1)
@@ -12994,7 +13580,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "canHat-Onlogic_2-import-fps:OSC_SIT8008BI-11-33E-40.000000"
+		(property "Footprint" "Oscillator:Oscillator_SMD_ECS_2520MV-xxx-xx-4Pin_2.5x2.0mm"
 			(at 41.91 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -13212,7 +13798,7 @@
 	)
 	(symbol
 		(lib_id "canHat-Onlogic_2-eagle-import:+3V")
-		(at 140.97 171.45 0)
+		(at 137.16 171.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13222,7 +13808,7 @@
 		(dnp no)
 		(uuid "097c6b55-628e-45fd-b0b6-ff5ff561aa85")
 		(property "Reference" "#REF4"
-			(at 140.97 171.45 0)
+			(at 137.16 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13233,7 +13819,7 @@
 			)
 		)
 		(property "Value" "+3V"
-			(at 142.74 167.12 0)
+			(at 138.93 167.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13244,7 +13830,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 140.97 171.45 0)
+			(at 137.16 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13255,7 +13841,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 171.45 0)
+			(at 137.16 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13266,7 +13852,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 140.97 171.45 0)
+			(at 137.16 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13289,8 +13875,8 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:GND")
-		(at 140.97 190.5 0)
+		(lib_id "power:GND")
+		(at 137.16 190.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13300,7 +13886,7 @@
 		(dnp no)
 		(uuid "0abdf347-c4b6-42b6-8d47-b19a961ae077")
 		(property "Reference" "#REF2"
-			(at 140.97 190.5 0)
+			(at 137.16 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13311,7 +13897,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 140.97 190.5 0)
+			(at 137.16 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13322,7 +13908,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 140.97 190.5 0)
+			(at 137.16 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13333,7 +13919,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 190.5 0)
+			(at 137.16 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13343,8 +13929,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 140.97 190.5 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 137.16 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13367,8 +13953,8 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:PESD24VL1BA")
-		(at 430.53 86.36 0)
+		(lib_id "power:PWR_FLAG")
+		(at 146.05 171.45 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13376,31 +13962,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1382c0e5-b504-4b23-b37a-29268bec574e")
-		(property "Reference" "CR4"
-			(at 421.005 82.3849 0)
+		(fields_autoplaced yes)
+		(uuid "0eb65479-d523-4220-ad48-92d9a0ee60ed")
+		(property "Reference" "#FLG04"
+			(at 146.05 173.355 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 3.4798 2.9578)
+					(size 1.27 1.27)
 				)
-				(justify right bottom)
 			)
 		)
-		(property "Value" "PESD24VL1BA"
-			(at 428.9476 78.5749 0)
+		(property "Value" "PWR_FLAG"
+			(at 146.05 176.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 3.4798 2.9578)
+					(size 1.27 1.27)
 				)
-				(justify right bottom)
 			)
 		)
-		(property "Footprint" "canHat-Onlogic_2-import-fps:SOD323"
-			(at 430.53 86.36 0)
+		(property "Footprint" ""
+			(at 146.05 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13411,7 +13997,163 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 430.53 86.36 0)
+			(at 146.05 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 146.05 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "214bf421-ef8a-4c89-8f12-a991b6763d60")
+		)
+		(instances
+			(project "canHat-Onlogic_2"
+				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
+					(reference "#FLG04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 389.89 80.01 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1074f853-d222-4a65-87af-01c1135e1e17")
+		(property "Reference" "#FLG06"
+			(at 389.89 81.915 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 389.89 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 389.89 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 389.89 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 389.89 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a47c1f27-87ce-4739-9e4b-553326bf73fa")
+		)
+		(instances
+			(project "canHat-Onlogic_2"
+				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
+					(reference "#FLG06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "canHat-Onlogic_2-eagle-import:PESD24VL1BA")
+		(at 431.8 86.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1382c0e5-b504-4b23-b37a-29268bec574e")
+		(property "Reference" "CR4"
+			(at 422.275 82.3849 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 3.4798 2.9578)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Value" "PESD24VL1BA"
+			(at 430.2176 78.5749 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 3.4798 2.9578)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Footprint" "canHat-Onlogic_2-import-fps:SOD323"
+			(at 431.8 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 431.8 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13422,7 +14164,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 430.53 86.36 0)
+			(at 431.8 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13766,7 +14508,7 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:GND")
+		(lib_id "power:GND")
 		(at 223.52 320.04 0)
 		(unit 1)
 		(body_style 1)
@@ -13820,7 +14562,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 223.52 320.04 0)
 			(hide yes)
 			(show_name no)
@@ -13876,7 +14618,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "canHat-Onlogic_2-import-fps:SOP63P599X175-16N"
+		(property "Footprint" "Package_SO:SSOP-16_3.9x4.9mm_P0.635mm"
 			(at 556.26 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -13961,6 +14703,86 @@
 			(project "canHat-Onlogic_2"
 				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
 					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:Jumper_2_Open")
+		(at 365.76 115.57 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1aaff639-88eb-45dc-813f-61169bf7dbce")
+		(property "Reference" "JP2"
+			(at 359.41 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Jumper_2_Open"
+			(at 361.95 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 365.76 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 365.76 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Jumper, 2-pole, open"
+			(at 365.76 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2ec8c6ef-b3bc-4698-96d6-739fccc10d9d")
+		)
+		(pin "2"
+			(uuid "9cdb6329-aa2f-4b15-8cff-03712cc5ed27")
+		)
+		(instances
+			(project "canHat-Onlogic_2"
+				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
+					(reference "JP2")
 					(unit 1)
 				)
 			)
@@ -14130,7 +14952,7 @@
 	)
 	(symbol
 		(lib_id "canHat-Onlogic_2-eagle-import:1778683")
-		(at 377.19 67.31 0)
+		(at 373.38 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14140,7 +14962,7 @@
 		(dnp no)
 		(uuid "1cee3acd-b542-4c77-bcd3-8b734c2f5157")
 		(property "Reference" "J3"
-			(at 384.04 81.788 0)
+			(at 380.23 81.788 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14151,7 +14973,7 @@
 			)
 		)
 		(property "Value" "1778683"
-			(at 383.54 56.388 0)
+			(at 379.73 56.388 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14162,7 +14984,7 @@
 			)
 		)
 		(property "Footprint" "canHat-Onlogic_2-import-fps:PHOENIX_1778683"
-			(at 377.19 67.31 0)
+			(at 373.38 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14173,7 +14995,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 377.19 67.31 0)
+			(at 373.38 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14184,7 +15006,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 377.19 67.31 0)
+			(at 373.38 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14385,7 +15207,7 @@
 	)
 	(symbol
 		(lib_id "canHat-Onlogic_2-eagle-import:PESD24VL1BA")
-		(at 408.94 86.36 0)
+		(at 411.48 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14395,7 +15217,7 @@
 		(dnp no)
 		(uuid "2145afa3-c46b-4713-a5df-1d00d402689a")
 		(property "Reference" "CR3"
-			(at 399.415 82.3849 0)
+			(at 401.955 82.3849 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14406,7 +15228,7 @@
 			)
 		)
 		(property "Value" "PESD24VL1BA"
-			(at 407.3576 78.5749 0)
+			(at 409.8976 78.5749 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14417,7 +15239,7 @@
 			)
 		)
 		(property "Footprint" "canHat-Onlogic_2-import-fps:SOD323"
-			(at 408.94 86.36 0)
+			(at 411.48 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14428,7 +15250,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 408.94 86.36 0)
+			(at 411.48 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14439,7 +15261,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 408.94 86.36 0)
+			(at 411.48 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14627,7 +15449,7 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:+5V")
+		(lib_id "power:+5V")
 		(at 416.56 302.26 0)
 		(unit 1)
 		(body_style 1)
@@ -14681,7 +15503,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 416.56 302.26 0)
 			(hide yes)
 			(show_name no)
@@ -14783,7 +15605,7 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:GND")
+		(lib_id "power:GND")
 		(at 104.14 190.5 0)
 		(unit 1)
 		(body_style 1)
@@ -14837,7 +15659,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 104.14 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -14893,7 +15715,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "canHat-Onlogic_2-import-fps:SOP63P599X175-16N"
+		(property "Footprint" "Package_SO:SSOP-16_3.9x4.9mm_P0.635mm"
 			(at 556.26 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -15065,7 +15887,7 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:!GND")
+		(lib_id "power:GND")
 		(at 417.83 325.12 0)
 		(unit 1)
 		(body_style 1)
@@ -15119,7 +15941,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 417.83 325.12 0)
 			(hide yes)
 			(show_name no)
@@ -15323,7 +16145,7 @@
 				)
 			)
 		)
-		(property "Value" "IN2-_2"
+		(property "Value" "IN4-"
 			(at 490.99 112.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15380,8 +16202,8 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:+5V")
-		(at 283.21 173.99 0)
+		(lib_id "power:+5V")
+		(at 281.94 172.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15391,7 +16213,7 @@
 		(dnp no)
 		(uuid "38b411fc-f6b7-4c95-9816-7912eb03a61a")
 		(property "Reference" "#REF51"
-			(at 283.21 173.99 0)
+			(at 281.94 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15402,7 +16224,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 284.98 169.66 0)
+			(at 283.71 168.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15413,7 +16235,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 283.21 173.99 0)
+			(at 281.94 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15424,7 +16246,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 283.21 173.99 0)
+			(at 281.94 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15434,8 +16256,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 283.21 173.99 0)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 281.94 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15458,8 +16280,8 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:GND")
-		(at 298.45 231.14 0)
+		(lib_id "power:GND")
+		(at 297.18 229.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15469,7 +16291,7 @@
 		(dnp no)
 		(uuid "39df010f-be3c-40e4-9cc5-b63cff462b9c")
 		(property "Reference" "#REF44"
-			(at 298.45 231.14 0)
+			(at 297.18 229.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15480,7 +16302,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 298.45 231.14 0)
+			(at 297.18 229.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15491,7 +16313,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 298.45 231.14 0)
+			(at 297.18 229.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15502,7 +16324,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 298.45 231.14 0)
+			(at 297.18 229.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15512,8 +16334,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 298.45 231.14 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 297.18 229.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15530,88 +16352,6 @@
 			(project "canHat-Onlogic_2"
 				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
 					(reference "#REF44")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 365.76 110.49 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3b489c2d-b401-416a-a6d3-ff653494e0cb")
-		(property "Reference" "R19"
-			(at 368.3 109.2199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "120"
-			(at 368.3 111.7599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
-			(at 363.982 110.49 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 365.76 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 365.76 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fe75c4cc-1c4b-4901-bff0-b2cfc79a9367")
-		)
-		(pin "2"
-			(uuid "171019e3-1756-4a4f-b8dd-0860231611de")
-		)
-		(instances
-			(project "canHat-Onlogic_2"
-				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
-					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -15696,7 +16436,7 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:GND")
+		(lib_id "power:GND")
 		(at 369.57 287.02 0)
 		(unit 1)
 		(body_style 1)
@@ -15750,7 +16490,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 369.57 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -15768,6 +16508,84 @@
 			(project "canHat-Onlogic_2"
 				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
 					(reference "#REF102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 490.22 243.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "403b547e-4bcb-4967-b70d-f615af3c7a66")
+		(property "Reference" "#PWR02"
+			(at 490.22 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 490.22 248.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 490.22 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 490.22 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 490.22 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f1427846-bd28-4cf8-8b89-c53912b5510d")
+		)
+		(instances
+			(project "canHat-Onlogic_2"
+				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -15855,7 +16673,7 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:!GND")
+		(lib_id "power:GND")
 		(at 360.68 326.39 0)
 		(unit 1)
 		(body_style 1)
@@ -15909,7 +16727,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 360.68 326.39 0)
 			(hide yes)
 			(show_name no)
@@ -15933,7 +16751,85 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:GND")
+		(lib_id "power:PWR_FLAG")
+		(at 275.59 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4680c7fb-b6eb-48ec-b75a-ee4c854a9fe8")
+		(property "Reference" "#FLG01"
+			(at 275.59 170.815 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 275.59 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 275.59 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 275.59 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f3421f39-6ff3-4336-8c80-61796a933d5b")
+		)
+		(instances
+			(project "canHat-Onlogic_2"
+				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 571.5 125.73 0)
 		(unit 1)
 		(body_style 1)
@@ -15987,7 +16883,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 571.5 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -16005,6 +16901,84 @@
 			(project "canHat-Onlogic_2"
 				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
 					(reference "#REF119")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 490.22 215.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4bd87b18-5ad0-4a61-a97b-3ccad2f175c3")
+		(property "Reference" "#PWR03"
+			(at 490.22 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 490.22 220.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 490.22 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 490.22 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 490.22 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5e026cb2-7a47-4ce6-89a2-2b1c31bdec68")
+		)
+		(instances
+			(project "canHat-Onlogic_2"
+				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -16043,7 +17017,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "canHat-Onlogic_2-import-fps:SO8_SOT96-1_NXP"
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 420.37 306.07 0)
 			(hide yes)
 			(show_name no)
@@ -16110,7 +17084,7 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:GND")
+		(lib_id "power:GND")
 		(at 571.5 67.31 0)
 		(unit 1)
 		(body_style 1)
@@ -16164,7 +17138,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 571.5 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -16452,7 +17426,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "MCP2518FDT-E/QBB"
+		(property "Value" "MCP2518FDT-E/SL"
 			(at 176.53 318.008 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16463,7 +17437,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "canHat-Onlogic_2-import-fps:SO14"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 196.85 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -16661,7 +17635,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "canHat-Onlogic_2-import-fps:SO8_SOT96-1_NXP"
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 318.77 306.07 0)
 			(hide yes)
 			(show_name no)
@@ -16738,7 +17712,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "63227d60-5710-46bd-9dde-71f0203412ad")
-		(property "Reference" "#J4"
+		(property "Reference" "J4"
 			(at 559.57 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16760,7 +17734,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "canHat-Onlogic_2-import-fps:PHOENIX_1778683"
 			(at 566.42 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -16820,7 +17794,7 @@
 		(instances
 			(project "canHat-Onlogic_2"
 				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
-					(reference "#J4")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -16991,7 +17965,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:Jumper_2_Open")
-		(at 373.38 154.94 0)
+		(at 368.3 157.48 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17002,7 +17976,7 @@
 		(fields_autoplaced yes)
 		(uuid "697cd8c9-2867-494b-b675-51ebfc0c874d")
 		(property "Reference" "JP1"
-			(at 373.38 148.59 0)
+			(at 361.95 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17012,7 +17986,7 @@
 			)
 		)
 		(property "Value" "Jumper_2_Open"
-			(at 373.38 151.13 0)
+			(at 364.49 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17022,7 +17996,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 373.38 154.94 0)
+			(at 368.3 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17033,7 +18007,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 373.38 154.94 0)
+			(at 368.3 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17044,7 +18018,7 @@
 			)
 		)
 		(property "Description" "Jumper, 2-pole, open"
-			(at 373.38 154.94 0)
+			(at 368.3 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17070,8 +18044,8 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:1UF")
-		(at 140.97 175.26 180)
+		(lib_id "power:GND")
+		(at 490.22 187.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17079,31 +18053,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "6bb859b1-f17e-4265-a281-0c0715c65838")
-		(property "Reference" "C5"
-			(at 146.685 179.705 0)
+		(fields_autoplaced yes)
+		(uuid "6a948e9b-7fb8-4a72-9859-6a16d07a3208")
+		(property "Reference" "#PWR04"
+			(at 490.22 194.31 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.778 1.5113)
+					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
-		(property "Value" "1uF"
-			(at 147.32 172.72 0)
+		(property "Value" "GND"
+			(at 490.22 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.778 1.5113)
+					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
-		(property "Footprint" "canHat-Onlogic_2-import-fps:0402"
-			(at 140.97 175.26 0)
+		(property "Footprint" ""
+			(at 490.22 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17114,7 +18088,85 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 175.26 0)
+			(at 490.22 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 490.22 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "567f0b2f-dc9e-4658-8f1d-e73b5c3c85d6")
+		)
+		(instances
+			(project "canHat-Onlogic_2"
+				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "canHat-Onlogic_2-eagle-import:1UF")
+		(at 137.16 175.26 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6bb859b1-f17e-4265-a281-0c0715c65838")
+		(property "Reference" "C5"
+			(at 142.875 179.705 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1uF"
+			(at 143.51 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "canHat-Onlogic_2-import-fps:0402"
+			(at 137.16 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17125,7 +18177,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 140.97 175.26 0)
+			(at 137.16 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17145,6 +18197,84 @@
 			(project "canHat-Onlogic_2"
 				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
 					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 386.08 82.55 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7041dfa8-3b59-4424-8e6b-2d9cc734b05b")
+		(property "Reference" "#FLG05"
+			(at 386.08 84.455 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 386.08 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 386.08 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 386.08 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 386.08 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d0e0b597-010d-4b7f-883b-a38ba2a02ba7")
+		)
+		(instances
+			(project "canHat-Onlogic_2"
+				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)
@@ -17493,7 +18623,7 @@
 				)
 			)
 		)
-		(property "Value" "IN1-_2"
+		(property "Value" "IN3-"
 			(at 490.99 97.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17550,7 +18680,7 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:GND")
+		(lib_id "power:GND")
 		(at 223.52 264.16 0)
 		(unit 1)
 		(body_style 1)
@@ -17604,7 +18734,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 223.52 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -17712,7 +18842,7 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:!GND")
+		(lib_id "power:GND")
 		(at 317.5 326.39 0)
 		(unit 1)
 		(body_style 1)
@@ -17766,7 +18896,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 317.5 326.39 0)
 			(hide yes)
 			(show_name no)
@@ -17868,7 +18998,7 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:+5V")
+		(lib_id "power:+5V")
 		(at 104.14 170.18 0)
 		(unit 1)
 		(body_style 1)
@@ -17922,7 +19052,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 104.14 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -17947,7 +19077,7 @@
 	)
 	(symbol
 		(lib_id "canHat-Onlogic_2-eagle-import:AP2112K-3.3TRG1")
-		(at 123.19 177.8 0)
+		(at 121.92 177.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17957,7 +19087,7 @@
 		(dnp no)
 		(uuid "843f1fa7-2a64-4ab3-9f4e-5d89995cb2be")
 		(property "Reference" "U3"
-			(at 115.5271 169.1524 0)
+			(at 114.2571 169.1524 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17968,7 +19098,7 @@
 			)
 		)
 		(property "Value" "AP2112K-3.3TRG1"
-			(at 115.5411 189.4507 0)
+			(at 114.2711 189.4507 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17978,8 +19108,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "canHat-Onlogic_2-import-fps:SOT95P285X140-5N"
-			(at 123.19 177.8 0)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 121.92 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17990,7 +19120,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 177.8 0)
+			(at 121.92 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18001,7 +19131,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 123.19 177.8 0)
+			(at 121.92 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18034,7 +19164,7 @@
 	)
 	(symbol
 		(lib_id "canHat-Onlogic_2-eagle-import:CPC1017N")
-		(at 504.19 176.53 0)
+		(at 502.92 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18043,8 +19173,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "84a8dbd4-d7d1-4183-b1bd-b9823f213649")
-		(property "Reference" "#U8"
-			(at 496.57 166.37 0)
+		(property "Reference" "U8"
+			(at 495.3 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18055,7 +19185,7 @@
 			)
 		)
 		(property "Value" "CPC1017N"
-			(at 496.57 189.23 0)
+			(at 495.3 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18065,8 +19195,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" ""
-			(at 504.19 176.53 0)
+		(property "Footprint" "Package_SO:SOP-4_3.8x4.1mm_P2.54mm"
+			(at 502.92 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18077,7 +19207,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 504.19 176.53 0)
+			(at 502.92 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18088,7 +19218,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 504.19 176.53 0)
+			(at 502.92 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18113,7 +19243,7 @@
 		(instances
 			(project "canHat-Onlogic_2"
 				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
-					(reference "#U8")
+					(reference "U8")
 					(unit 1)
 				)
 			)
@@ -18201,7 +19331,7 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:GND")
+		(lib_id "power:GND")
 		(at 327.66 287.02 0)
 		(unit 1)
 		(body_style 1)
@@ -18255,7 +19385,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 327.66 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -18438,7 +19568,7 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:GND")
+		(lib_id "power:GND")
 		(at 346.71 287.02 0)
 		(unit 1)
 		(body_style 1)
@@ -18492,7 +19622,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 346.71 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -18758,7 +19888,7 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:GND")
+		(lib_id "power:GND")
 		(at 422.91 121.92 0)
 		(unit 1)
 		(body_style 1)
@@ -18812,7 +19942,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 422.91 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -18837,7 +19967,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 365.76 151.13 0)
+		(at 368.3 147.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18848,7 +19978,7 @@
 		(fields_autoplaced yes)
 		(uuid "93fdc333-64c3-4d76-93c6-5b9f17bb9bc5")
 		(property "Reference" "R17"
-			(at 368.3 149.8599 0)
+			(at 370.84 146.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18859,7 +19989,7 @@
 			)
 		)
 		(property "Value" "120"
-			(at 368.3 152.3999 0)
+			(at 370.84 148.5899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18870,7 +20000,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
-			(at 363.982 151.13 90)
+			(at 366.522 147.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18881,7 +20011,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 365.76 151.13 0)
+			(at 368.3 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18892,7 +20022,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 365.76 151.13 0)
+			(at 368.3 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18919,7 +20049,7 @@
 	)
 	(symbol
 		(lib_id "canHat-Onlogic_2-eagle-import:STIFTLEISTE_2X20_W_2,54")
-		(at 290.83 198.12 0)
+		(at 289.56 196.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18929,7 +20059,7 @@
 		(dnp no)
 		(uuid "95015052-067b-4176-b33b-c9e6e0139fd0")
 		(property "Reference" "K2"
-			(at 289.56 172.085 0)
+			(at 288.29 170.815 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18940,7 +20070,7 @@
 			)
 		)
 		(property "Value" "Stiftleiste_2x20_W_2,54"
-			(at 290.83 198.12 0)
+			(at 289.56 196.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18951,7 +20081,7 @@
 			)
 		)
 		(property "Footprint" "canHat-Onlogic_2-import-fps:STIFTLEISTE_2X20_G_2,54"
-			(at 290.83 198.12 0)
+			(at 289.56 196.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18962,7 +20092,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 290.83 198.12 0)
+			(at 289.56 196.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18973,7 +20103,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 290.83 198.12 0)
+			(at 289.56 196.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19353,7 +20483,89 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:+5V")
+		(lib_id "Device:R")
+		(at 487.68 227.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9d801c23-8d28-4da9-a0c9-6a12c39f71df")
+		(property "Reference" "R20"
+			(at 490.22 226.0599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "470"
+			(at 490.22 228.5999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 485.902 227.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 487.68 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 487.68 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "43c55ff8-2ca2-4df7-932d-11420e54535d")
+		)
+		(pin "2"
+			(uuid "09cba360-8569-4eab-8fa4-17049ad8562c")
+		)
+		(instances
+			(project "canHat-Onlogic_2"
+				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
+					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
 		(at 340.36 266.7 0)
 		(unit 1)
 		(body_style 1)
@@ -19407,7 +20619,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 340.36 266.7 0)
 			(hide yes)
 			(show_name no)
@@ -19431,7 +20643,7 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:GND")
+		(lib_id "power:GND")
 		(at 356.87 287.02 0)
 		(unit 1)
 		(body_style 1)
@@ -19485,7 +20697,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 356.87 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -19519,7 +20731,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9e804b3a-dc05-4824-8f23-149475f0366c")
-		(property "Reference" "#U9"
+		(property "Reference" "U9"
 			(at 495.3 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19541,7 +20753,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOP-4_3.8x4.1mm_P2.54mm"
 			(at 502.92 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -19589,7 +20801,7 @@
 		(instances
 			(project "canHat-Onlogic_2"
 				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
-					(reference "#U9")
+					(reference "U9")
 					(unit 1)
 				)
 			)
@@ -19597,7 +20809,7 @@
 	)
 	(symbol
 		(lib_id "canHat-Onlogic_2-eagle-import:CPC1017N")
-		(at 502.92 256.54 0)
+		(at 502.92 259.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19606,8 +20818,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a13dff76-c6ab-4224-96e7-0c80fd1e25ef")
-		(property "Reference" "#U11"
-			(at 495.3 246.38 0)
+		(property "Reference" "U11"
+			(at 495.3 250.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19618,7 +20830,7 @@
 			)
 		)
 		(property "Value" "CPC1017N"
-			(at 495.3 269.24 0)
+			(at 495.3 271.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19628,8 +20840,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" ""
-			(at 502.92 256.54 0)
+		(property "Footprint" "Package_SO:SOP-4_3.8x4.1mm_P2.54mm"
+			(at 502.92 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19640,7 +20852,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 502.92 256.54 0)
+			(at 502.92 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19651,7 +20863,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 502.92 256.54 0)
+			(at 502.92 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19676,7 +20888,171 @@
 		(instances
 			(project "canHat-Onlogic_2"
 				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
-					(reference "#U11")
+					(reference "U11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 487.68 255.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a25a450f-0447-49f7-b45d-f06a63d3a75b")
+		(property "Reference" "R18"
+			(at 490.22 253.9999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "470"
+			(at 490.22 256.5399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 485.902 255.27 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 487.68 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 487.68 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b2a2300e-a41e-494f-9075-3841b32d6981")
+		)
+		(pin "2"
+			(uuid "9a916487-5cb2-449c-a806-8dd12c5e7ec1")
+		)
+		(instances
+			(project "canHat-Onlogic_2"
+				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
+					(reference "R18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 365.76 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a476a216-4aee-4149-aa0c-7c5bd7bc17b1")
+		(property "Reference" "R19"
+			(at 368.3 104.1399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "120"
+			(at 368.3 106.6799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+			(at 363.982 105.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 365.76 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 365.76 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c21afbf9-ff82-4f4a-bb9a-2776bf3b9957")
+		)
+		(pin "2"
+			(uuid "c406d419-5031-4a22-a28c-86d57c34edbe")
+		)
+		(instances
+			(project "canHat-Onlogic_2"
+				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -19715,7 +21091,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "canHat-Onlogic_2-import-fps:OSC_SIT8008BI-11-33E-40.000000"
+		(property "Footprint" "Oscillator:Oscillator_SMD_ECS_2520MV-xxx-xx-4Pin_2.5x2.0mm"
 			(at 41.91 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -19770,7 +21146,7 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:GND")
+		(lib_id "power:GND")
 		(at 175.26 185.42 0)
 		(unit 1)
 		(body_style 1)
@@ -19824,7 +21200,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 175.26 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -20349,7 +21725,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "MCP2518FDT-E/QBB"
+		(property "Value" "MCP2518FDT-E/SL"
 			(at 176.53 262.128 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20360,7 +21736,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "canHat-Onlogic_2-import-fps:SO14"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 196.85 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -20445,6 +21821,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 490.22 271.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b6a5a052-6d52-460c-9d0f-d1edf6a964d4")
+		(property "Reference" "#PWR01"
+			(at 490.22 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 490.22 276.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 490.22 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 490.22 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 490.22 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2af530de-801b-4b18-9000-74bfec6e9255")
+		)
+		(instances
+			(project "canHat-Onlogic_2"
+				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "canHat-Onlogic_2-eagle-import:+3V")
 		(at 363.22 302.26 0)
 		(unit 1)
@@ -20523,7 +21977,7 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:GND")
+		(lib_id "power:GND")
 		(at 424.18 162.56 0)
 		(unit 1)
 		(body_style 1)
@@ -20577,7 +22031,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 424.18 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -20683,7 +22137,7 @@
 	)
 	(symbol
 		(lib_id "canHat-Onlogic_2-eagle-import:CPC1017N")
-		(at 502.92 229.87 0)
+		(at 502.92 231.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20692,8 +22146,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c3fd18c0-3967-42ee-99cf-92820a0c4d6f")
-		(property "Reference" "#U10"
-			(at 495.3 219.71 0)
+		(property "Reference" "U10"
+			(at 495.3 220.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20704,7 +22158,7 @@
 			)
 		)
 		(property "Value" "CPC1017N"
-			(at 495.3 242.57 0)
+			(at 495.3 243.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20714,8 +22168,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" ""
-			(at 502.92 229.87 0)
+		(property "Footprint" "Package_SO:SOP-4_3.8x4.1mm_P2.54mm"
+			(at 502.92 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20726,7 +22180,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 502.92 229.87 0)
+			(at 502.92 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20737,7 +22191,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 502.92 229.87 0)
+			(at 502.92 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20762,7 +22216,7 @@
 		(instances
 			(project "canHat-Onlogic_2"
 				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
-					(reference "#U10")
+					(reference "U10")
 					(unit 1)
 				)
 			)
@@ -20931,88 +22385,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:Jumper_2_Open")
-		(at 373.38 114.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c91f8057-eb70-4c78-a94a-65ff935f7af9")
-		(property "Reference" "JP3"
-			(at 373.38 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Jumper_2_Open"
-			(at 373.38 110.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 373.38 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 373.38 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Jumper, 2-pole, open"
-			(at 373.38 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ab70f7b8-1fbc-4db8-a6fb-ca21ce75ace1")
-		)
-		(pin "2"
-			(uuid "eae0ace0-adeb-42eb-859d-5c7e72e4a9bd")
-		)
-		(instances
-			(project "canHat-Onlogic_2"
-				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
-					(reference "JP3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:GND")
-		(at 283.21 231.14 0)
+		(lib_id "power:GND")
+		(at 281.94 229.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21022,7 +22396,7 @@
 		(dnp no)
 		(uuid "cacd7651-7350-4153-b154-2325f6b1b2d1")
 		(property "Reference" "#REF045"
-			(at 283.21 231.14 0)
+			(at 281.94 229.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21033,7 +22407,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 283.21 231.14 0)
+			(at 281.94 229.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21044,7 +22418,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 283.21 231.14 0)
+			(at 281.94 229.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21055,7 +22429,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 283.21 231.14 0)
+			(at 281.94 229.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21065,8 +22439,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 283.21 231.14 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 281.94 229.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21170,7 +22544,7 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:!GND")
+		(lib_id "power:GND")
 		(at 463.55 325.12 0)
 		(unit 1)
 		(body_style 1)
@@ -21224,7 +22598,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 463.55 325.12 0)
 			(hide yes)
 			(show_name no)
@@ -21323,6 +22697,84 @@
 			(project "canHat-Onlogic_2"
 				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
 					(reference "CR2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 388.62 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d5fe913d-2fd3-491f-a114-78e7c673794d")
+		(property "Reference" "#FLG08"
+			(at 388.62 52.705 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 388.62 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 388.62 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 388.62 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 388.62 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d1ef6e4a-719b-4258-bd8b-740ce36fe40b")
+		)
+		(instances
+			(project "canHat-Onlogic_2"
+				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
+					(reference "#FLG08")
 					(unit 1)
 				)
 			)
@@ -21488,7 +22940,7 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:+5V")
+		(lib_id "power:+5V")
 		(at 314.96 302.26 0)
 		(unit 1)
 		(body_style 1)
@@ -21542,7 +22994,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 314.96 302.26 0)
 			(hide yes)
 			(show_name no)
@@ -21887,7 +23339,7 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:GND")
+		(lib_id "power:GND")
 		(at 340.36 287.02 0)
 		(unit 1)
 		(body_style 1)
@@ -21941,7 +23393,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 340.36 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -22049,7 +23501,7 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:+5V")
+		(lib_id "power:+5V")
 		(at 327.66 266.7 0)
 		(unit 1)
 		(body_style 1)
@@ -22103,7 +23555,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 327.66 266.7 0)
 			(hide yes)
 			(show_name no)
@@ -22127,7 +23579,7 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:GND")
+		(lib_id "power:GND")
 		(at 54.61 243.84 0)
 		(unit 1)
 		(body_style 1)
@@ -22181,7 +23633,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 54.61 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -22205,7 +23657,7 @@
 		)
 	)
 	(symbol
-		(lib_id "canHat-Onlogic_2-eagle-import:GND")
+		(lib_id "power:GND")
 		(at 54.61 284.48 0)
 		(unit 1)
 		(body_style 1)
@@ -22259,7 +23711,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 54.61 284.48 0)
 			(hide yes)
 			(show_name no)
@@ -22433,6 +23885,248 @@
 			(project "canHat-Onlogic_2"
 				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
 					(reference "#REF131")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 487.68 171.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f5a3b87e-18ac-4f67-9d25-03bbc9a872ff")
+		(property "Reference" "R22"
+			(at 490.22 170.1799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "470"
+			(at 490.22 172.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 485.902 171.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 487.68 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 487.68 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f64eb10f-b4bf-47af-b583-235e15637987")
+		)
+		(pin "2"
+			(uuid "beb441be-6e52-4d25-bb8b-a437ffd34718")
+		)
+		(instances
+			(project "canHat-Onlogic_2"
+				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
+					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 487.68 199.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f75e6e76-fd3f-4867-8436-1b7ae7603b00")
+		(property "Reference" "R21"
+			(at 490.22 198.1199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "470"
+			(at 490.22 200.6599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 485.902 199.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 487.68 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 487.68 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "15345932-5644-49ef-a8e9-d90fe0a5e250")
+		)
+		(pin "2"
+			(uuid "40c86ae5-aa69-48f8-ac75-a459b5317477")
+		)
+		(instances
+			(project "canHat-Onlogic_2"
+				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
+					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 303.53 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fc4726ab-f8ad-44b4-9e45-ef63b7330641")
+		(property "Reference" "#FLG02"
+			(at 303.53 170.815 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 303.53 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 303.53 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 303.53 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 303.53 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a913a75e-419c-4f85-a97c-51c5b791116d")
+		)
+		(instances
+			(project "canHat-Onlogic_2"
+				(path "/ec82db4e-9368-44bb-aeec-8955337cfba4"
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
