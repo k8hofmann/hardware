@@ -578,7 +578,7 @@
 	(footprint "canHat-Onlogic_2-import-fps:0402"
 		(layer "F.Cu")
 		(uuid "04d6d6eb-5476-4eed-9be0-eed721bbe985")
-		(at 107.5011 117.5536)
+		(at 119.0411 70.0286)
 		(property "Reference" "C1"
 			(at -3.755859 1.110531 0)
 			(layer "F.SilkS")
@@ -1590,7 +1590,7 @@
 	(footprint "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 		(layer "F.Cu")
 		(uuid "11a27477-1b07-4503-8086-7c9cc473e517")
-		(at 111.9611 122.5286 90)
+		(at 123.2711 75.0036 90)
 		(descr "SOIC, 14 Pin (JEDEC MS-012AB, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_14.pdf)")
 		(tags "SOIC SO")
 		(property "Reference" "U1"
@@ -2189,9 +2189,9 @@
 	(footprint "canHat-Onlogic_2-import-fps:0402"
 		(layer "F.Cu")
 		(uuid "1d65c70f-4d6a-4e86-927b-36e5afa3aeb6")
-		(at 118.9677 115.5036)
+		(at 118.4677 82.5036)
 		(property "Reference" "C4"
-			(at -3.755859 1.110531 0)
+			(at -4.255859 -32.389469 0)
 			(layer "F.SilkS")
 			(uuid "c672a762-dff2-4b46-a522-f965dd0aa3f2")
 			(effects
@@ -2785,7 +2785,7 @@
 	(footprint "canHat-Onlogic_2-import-fps:0402"
 		(layer "F.Cu")
 		(uuid "24867797-38e3-4b9b-85c2-d2db61507fde")
-		(at 109.5011 117.0036 90)
+		(at 121.0411 69.4786 90)
 		(property "Reference" "R7"
 			(at -3.755859 1.110531 90)
 			(layer "F.SilkS")
@@ -3954,7 +3954,7 @@
 	(footprint "canHat-Onlogic_2-import-fps:0402"
 		(layer "F.Cu")
 		(uuid "2ad5ddc6-73a8-4524-9dd0-3e966b334901")
-		(at 121.0011 117.0036 90)
+		(at 120.5011 83.5036 90)
 		(property "Reference" "R8"
 			(at -3.755859 1.110531 90)
 			(layer "F.SilkS")
@@ -4392,7 +4392,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "3ce16ec5-b720-4f7e-8f69-a14ae4fdb80b")
-		(at 107.5011 102.0036 180)
+		(at 107.8636 106.5036 180)
 		(descr "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U3"
@@ -4948,7 +4948,7 @@
 	(footprint "canHat-Onlogic_2-import-fps:0402"
 		(layer "F.Cu")
 		(uuid "492453f8-521e-4a4d-ba86-b46e5e258736")
-		(at 124.0011 117.0036 -90)
+		(at 115.0011 81.037 -90)
 		(property "Reference" "R5"
 			(at -3.755859 1.110531 90)
 			(layer "F.SilkS")
@@ -5083,7 +5083,7 @@
 	(footprint "canHat-Onlogic_2-import-fps:0402"
 		(layer "F.Cu")
 		(uuid "4f6a5929-2c80-4805-960d-9d933ef10a5d")
-		(at 111.0011 117.0036 -90)
+		(at 122.5411 69.4786 -90)
 		(property "Reference" "R1"
 			(at -3.755859 1.110531 90)
 			(layer "F.SilkS")
@@ -5218,7 +5218,7 @@
 	(footprint "canHat-Onlogic_2-import-fps:0402"
 		(layer "F.Cu")
 		(uuid "52122fdc-00a7-4a50-b723-ddb5416b3a32")
-		(at 112.5011 117.0036 -90)
+		(at 113.5011 81.037 -90)
 		(property "Reference" "R2"
 			(at -3.755859 1.110531 90)
 			(layer "F.SilkS")
@@ -5793,7 +5793,7 @@
 	(footprint "canHat-Onlogic_2-import-fps:0402"
 		(layer "F.Cu")
 		(uuid "5d9ecd69-df46-4295-9f47-10e1341ce8ed")
-		(at 122.5011 117.0036 -90)
+		(at 122.0011 83.5036 -90)
 		(property "Reference" "R4"
 			(at -3.755859 1.110531 90)
 			(layer "F.SilkS")
@@ -6073,7 +6073,7 @@
 	(footprint "canHat-Onlogic_2-import-fps:0402"
 		(layer "F.Cu")
 		(uuid "6313de92-c70d-4e90-beff-3d6f4309ecad")
-		(at 117.5011 128.537 -90)
+		(at 105.5011 136.037 -90)
 		(property "Reference" "C8"
 			(at -3.755859 1.110531 90)
 			(layer "F.SilkS")
@@ -6924,7 +6924,7 @@
 	(footprint "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 		(layer "F.Cu")
 		(uuid "74d202e3-fffd-4830-b76c-901fe22f23bc")
-		(at 123.9611 122.4786 90)
+		(at 123.4611 88.9786 90)
 		(descr "SOIC, 14 Pin (JEDEC MS-012AB, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_14.pdf)")
 		(tags "SOIC SO")
 		(property "Reference" "U2"
@@ -7365,7 +7365,7 @@
 	(footprint "canHat-Onlogic_2-import-fps:0402"
 		(layer "F.Cu")
 		(uuid "770a83b0-45e0-46c8-8c19-7d58672319d3")
-		(at 118.9677 117.4344)
+		(at 118.4677 83.9344)
 		(property "Reference" "C3"
 			(at -3.755859 1.110531 0)
 			(layer "F.SilkS")
@@ -8258,7 +8258,7 @@
 	(footprint "Oscillator:Oscillator_SMD_ECS_2520MV-xxx-xx-4Pin_2.5x2.0mm"
 		(layer "F.Cu")
 		(uuid "96c4cac7-567c-4c15-b663-fcf60de2912d")
-		(at 127.0011 129.0036)
+		(at 126.5011 94.5036 180)
 		(descr "Miniature Crystal Clock Oscillator ECS 2520MV series, https://www.ecsxtal.com/store/pdf/ECS-2520MV.pdf")
 		(tags "Miniature Crystal Clock Oscillator ECS 2520MV series SMD SMT HCMOS")
 		(property "Reference" "G2"
@@ -8284,7 +8284,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8297,7 +8297,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8321,34 +8321,14 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -1.11 0.32)
-			(end -1.11 -0.32)
+			(start 1.11 0.32)
+			(end 1.11 -0.32)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "3a103450-98bf-4864-8a5c-3a2d8530e585")
-		)
-		(fp_line
-			(start -0.38 -1.56)
-			(end -1.07 -1.56)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "b082386a-3b50-493a-a8a8-f8d91a19a116")
-		)
-		(fp_line
-			(start -0.17 1.36)
-			(end 0.17 1.36)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "9c1ee217-468a-4215-a180-363c717fd4de")
+			(uuid "68b1cc2f-b66e-44cb-bfa0-2ddd79f8155c")
 		)
 		(fp_line
 			(start -0.16 -1.36)
@@ -8361,14 +8341,34 @@
 			(uuid "cf144ea4-23de-4dc8-969a-d62051416f93")
 		)
 		(fp_line
-			(start 1.11 0.32)
-			(end 1.11 -0.32)
+			(start -0.17 1.36)
+			(end 0.17 1.36)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "68b1cc2f-b66e-44cb-bfa0-2ddd79f8155c")
+			(uuid "9c1ee217-468a-4215-a180-363c717fd4de")
+		)
+		(fp_line
+			(start -0.38 -1.56)
+			(end -1.07 -1.56)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b082386a-3b50-493a-a8a8-f8d91a19a116")
+		)
+		(fp_line
+			(start -1.11 0.32)
+			(end -1.11 -0.32)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3a103450-98bf-4864-8a5c-3a2d8530e585")
 		)
 		(fp_arc
 			(start -0.38 -1.56)
@@ -8382,24 +8382,14 @@
 			(uuid "a8a7c0fe-0a19-4866-a67e-45a83e7a759b")
 		)
 		(fp_line
-			(start -1.38 -1.63)
-			(end -1.38 1.63)
+			(start 1.38 -1.63)
+			(end 1.38 1.63)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "eef521fa-4e74-4659-b96e-ccebf0765e28")
-		)
-		(fp_line
-			(start -1.38 -1.63)
-			(end 1.38 -1.63)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "6dbbec73-1748-4187-abed-073bf42d11ec")
+			(uuid "5cd7136b-c079-4318-be1b-a31cc8712f71")
 		)
 		(fp_line
 			(start -1.38 1.63)
@@ -8412,44 +8402,34 @@
 			(uuid "2ae37431-9c2f-471c-a64a-6a954a4c79f8")
 		)
 		(fp_line
-			(start 1.38 -1.63)
-			(end 1.38 1.63)
+			(start -1.38 -1.63)
+			(end 1.38 -1.63)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "5cd7136b-c079-4318-be1b-a31cc8712f71")
+			(uuid "6dbbec73-1748-4187-abed-073bf42d11ec")
 		)
 		(fp_line
-			(start -1 -0.75)
-			(end -1 1.25)
+			(start -1.38 -1.63)
+			(end -1.38 1.63)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.Fab")
-			(uuid "89b8636f-c386-4c09-8551-724f44b6f345")
+			(layer "F.CrtYd")
+			(uuid "eef521fa-4e74-4659-b96e-ccebf0765e28")
 		)
 		(fp_line
-			(start -1 -0.75)
-			(end -0.5 -1.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "c91155af-617d-4c9c-b4df-a3925bf238db")
-		)
-		(fp_line
-			(start -1 1.25)
+			(start 1 -1.25)
 			(end 1 1.25)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "6d448afd-12a4-4a51-b22e-6cd0f874b578")
+			(uuid "eea14791-77b5-4208-8715-f01dac6d06e4")
 		)
 		(fp_line
 			(start -0.5 -1.25)
@@ -8462,14 +8442,34 @@
 			(uuid "c5cad8ee-ac81-401a-8633-ef6bd5539de9")
 		)
 		(fp_line
-			(start 1 -1.25)
+			(start -1 1.25)
 			(end 1 1.25)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "eea14791-77b5-4208-8715-f01dac6d06e4")
+			(uuid "6d448afd-12a4-4a51-b22e-6cd0f874b578")
+		)
+		(fp_line
+			(start -1 -0.75)
+			(end -0.5 -1.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c91155af-617d-4c9c-b4df-a3925bf238db")
+		)
+		(fp_line
+			(start -1 -0.75)
+			(end -1 1.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "89b8636f-c386-4c09-8551-724f44b6f345")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 90)
@@ -8483,7 +8483,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.725 -0.925)
+			(at -0.725 -0.925 180)
 			(size 0.8 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -8493,7 +8493,7 @@
 			(uuid "8e4bdfd4-7211-4c30-b7e8-011193ff8473")
 		)
 		(pad "2" smd roundrect
-			(at -0.725 0.925)
+			(at -0.725 0.925 180)
 			(size 0.8 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -8503,7 +8503,7 @@
 			(uuid "20c074cb-9607-4354-9b16-b54935ae2cdf")
 		)
 		(pad "3" smd roundrect
-			(at 0.725 0.925)
+			(at 0.725 0.925 180)
 			(size 0.8 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -8513,7 +8513,7 @@
 			(uuid "e3f2a02d-5cf8-4010-9e55-6307399bcf2b")
 		)
 		(pad "4" smd roundrect
-			(at 0.725 -0.925)
+			(at 0.725 -0.925 180)
 			(size 0.8 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -8538,7 +8538,7 @@
 	(footprint "canHat-Onlogic_2-import-fps:0603"
 		(layer "F.Cu")
 		(uuid "989107d0-d839-4d0e-83d0-c11d28292ad5")
-		(at 108.5011 98.5036 -90)
+		(at 111.0011 106.7148 90)
 		(property "Reference" "C6"
 			(at -1.61925 -1.7145 90)
 			(layer "F.SilkS")
@@ -8548,7 +8548,7 @@
 					(size 0.92 0.92)
 					(thickness 0.08)
 				)
-				(justify right top)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "1uF"
@@ -8594,24 +8594,14 @@
 		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -1.4478 0.8128)
-			(end 1.4478 0.8128)
+			(start 1.4478 -0.8128)
+			(end -1.4478 -0.8128)
 			(stroke
 				(width 0.3)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "ec3a516c-c852-4c17-8aa2-ddb3d228b31d")
-		)
-		(fp_line
-			(start -1.4478 -0.8128)
-			(end -1.4478 0.8128)
-			(stroke
-				(width 0.3)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "d91868c6-de82-4c91-819c-79dbf2033c68")
+			(uuid "90af6ccf-7004-4d8f-a210-5a6d81bcaed0")
 		)
 		(fp_line
 			(start 1.4478 -0.8128)
@@ -8624,14 +8614,24 @@
 			(uuid "871f8e47-572d-473b-be17-029f460ca06c")
 		)
 		(fp_line
-			(start 1.4478 -0.8128)
-			(end -1.4478 -0.8128)
+			(start -1.4478 -0.8128)
+			(end -1.4478 0.8128)
 			(stroke
 				(width 0.3)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "90af6ccf-7004-4d8f-a210-5a6d81bcaed0")
+			(uuid "d91868c6-de82-4c91-819c-79dbf2033c68")
+		)
+		(fp_line
+			(start -1.4478 0.8128)
+			(end 1.4478 0.8128)
+			(stroke
+				(width 0.3)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ec3a516c-c852-4c17-8aa2-ddb3d228b31d")
 		)
 		(fp_circle
 			(center 0 0)
@@ -8645,7 +8645,7 @@
 			(uuid "b1e0bdc7-3495-4e57-add0-a3cf073910a0")
 		)
 		(pad "1" smd rect
-			(at -0.7112 0 270)
+			(at -0.7112 0 90)
 			(size 0.8128 0.9652)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+5V")
@@ -8657,7 +8657,7 @@
 			(uuid "700e69c9-fccf-4362-8f8d-4f0137b9cfd8")
 		)
 		(pad "2" smd rect
-			(at 0.7112 0 270)
+			(at 0.7112 0 90)
 			(size 0.8128 0.9652)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -9054,7 +9054,7 @@
 	(footprint "canHat-Onlogic_2-import-fps:0402"
 		(layer "F.Cu")
 		(uuid "aa0d87bb-7bb7-4e27-90ec-cb8a6d3845a2")
-		(at 125.5011 117.037 -90)
+		(at 115.0011 76.037 -90)
 		(property "Reference" "R6"
 			(at -3.755859 1.110531 90)
 			(layer "F.SilkS")
@@ -10318,7 +10318,7 @@
 	(footprint "Oscillator:Oscillator_SMD_ECS_2520MV-xxx-xx-4Pin_2.5x2.0mm"
 		(layer "F.Cu")
 		(uuid "d0482e02-0fd7-4323-92df-bedc704f4bb1")
-		(at 114.9611 129.0286)
+		(at 126.2761 80.5786 180)
 		(descr "Miniature Crystal Clock Oscillator ECS 2520MV series, https://www.ecsxtal.com/store/pdf/ECS-2520MV.pdf")
 		(tags "Miniature Crystal Clock Oscillator ECS 2520MV series SMD SMT HCMOS")
 		(property "Reference" "G1"
@@ -10344,7 +10344,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -10357,7 +10357,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -10381,34 +10381,14 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -1.11 0.32)
-			(end -1.11 -0.32)
+			(start 1.11 0.32)
+			(end 1.11 -0.32)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "7a8d7310-c076-4baa-b8ca-af0ba62ce4d9")
-		)
-		(fp_line
-			(start -0.38 -1.56)
-			(end -1.07 -1.56)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "75ac25c1-aba9-4410-89c9-825c5b38d856")
-		)
-		(fp_line
-			(start -0.17 1.36)
-			(end 0.17 1.36)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "edb93798-979b-49ed-b23b-318734d46fb9")
+			(uuid "5cdfe707-7d9a-4c00-a4d4-0096cf86d5d4")
 		)
 		(fp_line
 			(start -0.16 -1.36)
@@ -10421,14 +10401,34 @@
 			(uuid "18fd0323-cb64-4057-b8af-721784663ded")
 		)
 		(fp_line
-			(start 1.11 0.32)
-			(end 1.11 -0.32)
+			(start -0.17 1.36)
+			(end 0.17 1.36)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "5cdfe707-7d9a-4c00-a4d4-0096cf86d5d4")
+			(uuid "edb93798-979b-49ed-b23b-318734d46fb9")
+		)
+		(fp_line
+			(start -0.38 -1.56)
+			(end -1.07 -1.56)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "75ac25c1-aba9-4410-89c9-825c5b38d856")
+		)
+		(fp_line
+			(start -1.11 0.32)
+			(end -1.11 -0.32)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7a8d7310-c076-4baa-b8ca-af0ba62ce4d9")
 		)
 		(fp_arc
 			(start -0.38 -1.56)
@@ -10442,24 +10442,14 @@
 			(uuid "0efb7c2c-be5b-40fc-82a4-4961fa3e7e63")
 		)
 		(fp_line
-			(start -1.38 -1.63)
-			(end -1.38 1.63)
+			(start 1.38 -1.63)
+			(end 1.38 1.63)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "6c82f971-fa4d-404b-97ef-2d28e4c31bb1")
-		)
-		(fp_line
-			(start -1.38 -1.63)
-			(end 1.38 -1.63)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "355762e4-c3ab-46d1-bbca-698f1b289195")
+			(uuid "97d9fc55-aa0d-42fc-ae55-f20c91034816")
 		)
 		(fp_line
 			(start -1.38 1.63)
@@ -10472,44 +10462,34 @@
 			(uuid "d2c12c57-664b-4f99-a6e0-9c23f6ed65df")
 		)
 		(fp_line
-			(start 1.38 -1.63)
-			(end 1.38 1.63)
+			(start -1.38 -1.63)
+			(end 1.38 -1.63)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "97d9fc55-aa0d-42fc-ae55-f20c91034816")
+			(uuid "355762e4-c3ab-46d1-bbca-698f1b289195")
 		)
 		(fp_line
-			(start -1 -0.75)
-			(end -1 1.25)
+			(start -1.38 -1.63)
+			(end -1.38 1.63)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.Fab")
-			(uuid "e91ac0ba-bfa3-440c-a94b-7191257405d2")
+			(layer "F.CrtYd")
+			(uuid "6c82f971-fa4d-404b-97ef-2d28e4c31bb1")
 		)
 		(fp_line
-			(start -1 -0.75)
-			(end -0.5 -1.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "0ce75244-748a-43bf-ba7e-c92039d4b0a7")
-		)
-		(fp_line
-			(start -1 1.25)
+			(start 1 -1.25)
 			(end 1 1.25)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "259aa7f7-b3f9-4b7c-b504-511138549267")
+			(uuid "ad383080-22d2-434e-a88a-925d23166ab3")
 		)
 		(fp_line
 			(start -0.5 -1.25)
@@ -10522,14 +10502,34 @@
 			(uuid "5c2fdebf-4f93-46d8-b0c8-cb4b739ac146")
 		)
 		(fp_line
-			(start 1 -1.25)
+			(start -1 1.25)
 			(end 1 1.25)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "ad383080-22d2-434e-a88a-925d23166ab3")
+			(uuid "259aa7f7-b3f9-4b7c-b504-511138549267")
+		)
+		(fp_line
+			(start -1 -0.75)
+			(end -0.5 -1.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "0ce75244-748a-43bf-ba7e-c92039d4b0a7")
+		)
+		(fp_line
+			(start -1 -0.75)
+			(end -1 1.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e91ac0ba-bfa3-440c-a94b-7191257405d2")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 90)
@@ -10543,7 +10543,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.725 -0.925)
+			(at -0.725 -0.925 180)
 			(size 0.8 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -10553,7 +10553,7 @@
 			(uuid "d23ec5fb-c29c-4b1e-a910-886adcccaa95")
 		)
 		(pad "2" smd roundrect
-			(at -0.725 0.925)
+			(at -0.725 0.925 180)
 			(size 0.8 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -10563,7 +10563,7 @@
 			(uuid "f3315699-41bc-49eb-bdb6-11b01263b580")
 		)
 		(pad "3" smd roundrect
-			(at 0.725 0.925)
+			(at 0.725 0.925 180)
 			(size 0.8 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -10573,7 +10573,7 @@
 			(uuid "e9db30c7-105a-4e75-8baf-bb1bdff876ca")
 		)
 		(pad "4" smd roundrect
-			(at 0.725 -0.925)
+			(at 0.725 -0.925 180)
 			(size 0.8 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -10758,7 +10758,7 @@
 	(footprint "canHat-Onlogic_2-import-fps:0402"
 		(layer "F.Cu")
 		(uuid "d3ab7307-bd26-460c-9a3d-0f578e594991")
-		(at 116.5011 133.037 -90)
+		(at 116.5011 129.537 -90)
 		(property "Reference" "C10"
 			(at -3.755859 1.110531 90)
 			(layer "F.SilkS")
@@ -11318,7 +11318,7 @@
 	(footprint "canHat-Onlogic_2-import-fps:0402"
 		(layer "F.Cu")
 		(uuid "dec0a11a-54fe-4b3b-837d-0b2802dcf1e3")
-		(at 107.9677 105.0036 180)
+		(at 107.9677 109.0036 180)
 		(property "Reference" "C5"
 			(at -3.755859 1.110531 0)
 			(layer "F.SilkS")
@@ -11332,7 +11332,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 0 0 0)
+			(at -6 0.5 0)
 			(layer "F.Fab")
 			(uuid "965feee4-4fb4-4f52-be99-323a74f0d615")
 			(effects
@@ -11453,7 +11453,7 @@
 	(footprint "canHat-Onlogic_2-import-fps:0402"
 		(layer "F.Cu")
 		(uuid "df3ce4d9-b8f0-4c02-8943-fa94d47c6474")
-		(at 114.0011 117.0036 -90)
+		(at 113.5011 76.037 -90)
 		(property "Reference" "R3"
 			(at -3.755859 1.110531 90)
 			(layer "F.SilkS")
@@ -11964,7 +11964,7 @@
 	(footprint "canHat-Onlogic_2-import-fps:0402"
 		(layer "F.Cu")
 		(uuid "f1501da9-b1bb-4ce5-997e-e1854288e28b")
-		(at 129.5011 128.5036 -90)
+		(at 117.5011 136.0036 -90)
 		(property "Reference" "C7"
 			(at -3.755859 1.110531 90)
 			(layer "F.SilkS")
@@ -12842,9 +12842,9 @@
 	(footprint "canHat-Onlogic_2-import-fps:0402"
 		(layer "F.Cu")
 		(uuid "fa0cf846-58ff-4329-8609-0776ba107389")
-		(at 107.4677 115.5536)
+		(at 118.9677 68.5036)
 		(property "Reference" "C2"
-			(at -3.755859 1.110531 0)
+			(at 7.784141 -46.414469 0)
 			(layer "F.SilkS")
 			(uuid "6414f20c-9c09-4ecd-98d7-540a92bb92b2")
 			(effects
@@ -15234,7 +15234,7 @@
 	)
 	(gr_line
 		(start 100.0011 149.0036)
-		(end 182.0011 149.0036)
+		(end 175 149.0036)
 		(stroke
 			(width 0.3)
 			(type default)
@@ -15244,13 +15244,33 @@
 	)
 	(gr_line
 		(start 120 50)
-		(end 120 95)
+		(end 120 105)
 		(stroke
 			(width 0.3)
 			(type default)
 		)
 		(layer "Edge.Cuts")
 		(uuid "042fe72d-0c45-4a52-971c-0a3d2ea973c3")
+	)
+	(gr_line
+		(start 175 105)
+		(end 120 105)
+		(stroke
+			(width 0.3)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "38637979-4c2b-4b8f-bed8-06c6b8a69096")
+	)
+	(gr_line
+		(start 175 149.0036)
+		(end 175 105)
+		(stroke
+			(width 0.3)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "3d634c5f-d52b-4a7b-960f-36254dc0dc84")
 	)
 	(segment
 		(start 120.80485 93.38485)
